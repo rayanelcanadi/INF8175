@@ -1,0 +1,80 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 55
+  winner                      : Crabe géant des Caraïbes #RANKER_05
+  player_R                    : Crabe géant des Caraïbes #RANKER_05
+  player_B                    : Cachalot Tranchées #otot2
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 89.4
+  time_left_B                 : 899.92
+  time_used_R                 : 810.6
+  time_used_B                 : 0.08
+  avg_time_per_move_R         : 28.9498
+  avg_time_per_move_B         : 0.003
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0006     900.00      1      0
+    2  Cachalot Tranchées #otot2   B      (8,7)    0.0009     900.00      1      1
+    3  Crabe géant des Caraïbes …  R      (8,6)   65.0805     834.92      2      1
+    4  Cachalot Tranchées #otot2   B      (6,0)    0.0004     900.00      2      2
+    5  Crabe géant des Caraïbes …  R     (10,5)   65.1365     769.78      3      2
+    6  Cachalot Tranchées #otot2   B      (9,5)    0.0052     899.99      3      3
+    7  Crabe géant des Caraïbes …  R      (9,6)    3.5857     766.20      4      3
+    8  Cachalot Tranchées #otot2   B      (6,7)    0.0056     899.99      4      4
+    9  Crabe géant des Caraïbes …  R      (6,8)   65.1743     701.02      5      4
+   10  Cachalot Tranchées #otot2   B      (5,8)    0.0039     899.98      5      5
+   11  Crabe géant des Caraïbes …  R      (5,9)   65.0588     635.96      6      5
+   12  Cachalot Tranchées #otot2   B      (4,9)    0.0034     899.98      6      6
+   13  Crabe géant des Caraïbes …  R     (2,12)   65.0054     570.96      7      6
+   14  Cachalot Tranchées #otot2   B     (4,10)    0.0030     899.98      7      7
+   15  Crabe géant des Caraïbes …  R     (4,11)    9.1817     561.78      8      7
+   16  Cachalot Tranchées #otot2   B     (5,10)    0.0029     899.97      8      8
+   17  Crabe géant des Caraïbes …  R     (5,11)   65.5004     496.28      9      8
+   18  Cachalot Tranchées #otot2   B     (6,10)    0.0033     899.97      9      9
+   19  Crabe géant des Caraïbes …  R     (6,11)   65.1797     431.10     10      9
+   20  Cachalot Tranchées #otot2   B     (7,10)    0.0038     899.97     10     10
+   21  Crabe géant des Caraïbes …  R     (7,11)   11.1617     419.93     11     10
+   22  Cachalot Tranchées #otot2   B     (3,11)    0.0040     899.96     11     11
+   23  Crabe géant des Caraïbes …  R     (3,12)    9.3390     410.60     12     11
+   24  Cachalot Tranchées #otot2   B     (1,12)    0.0035     899.96     12     12
+   25  Crabe géant des Caraïbes …  R     (2,11)   24.6588     385.94     13     12
+   26  Cachalot Tranchées #otot2   B     (8,10)    0.0035     899.96     13     13
+   27  Crabe géant des Caraïbes …  R     (8,11)    8.6457     377.29     14     13
+   28  Cachalot Tranchées #otot2   B     (9,10)    0.0030     899.95     14     14
+   29  Crabe géant des Caraïbes …  R     (9,11)   62.9687     314.32     15     14
+   30  Cachalot Tranchées #otot2   B    (10,10)    0.0024     899.95     15     15
+   31  Crabe géant des Caraïbes …  R      (6,5)   52.5556     261.77     16     15
+   32  Cachalot Tranchées #otot2   B    (10,11)    0.0025     899.95     16     16
+   33  Crabe géant des Caraïbes …  R    (10,12)   43.7262     218.04     17     16
+   34  Cachalot Tranchées #otot2   B     (9,12)    0.0023     899.95     17     17
+   35  Crabe géant des Caraïbes …  R      (7,6)   36.3890     181.65     18     17
+   36  Cachalot Tranchées #otot2   B     (9,13)    0.0029     899.94     18     18
+   37  Crabe géant des Caraïbes …  R      (6,6)   30.4455     151.21     19     18
+   38  Cachalot Tranchées #otot2   B      (5,7)    0.0026     899.94     19     19
+   39  Crabe géant des Caraïbes …  R      (5,5)   25.3178     125.89     20     19
+   40  Cachalot Tranchées #otot2   B      (4,6)    0.0065     899.93     20     20
+   41  Crabe géant des Caraïbes …  R      (4,5)    5.0486     120.84     21     20
+   42  Cachalot Tranchées #otot2   B      (3,5)    0.0025     899.93     21     21
+   43  Crabe géant des Caraïbes …  R      (3,6)    5.8491     114.99     22     21
+   44  Cachalot Tranchées #otot2   B      (2,6)    0.0024     899.93     22     22
+   45  Crabe géant des Caraïbes …  R      (2,7)    3.4776     111.51     23     22
+   46  Cachalot Tranchées #otot2   B      (1,7)    0.0022     899.93     23     23
+   47  Crabe géant des Caraïbes …  R      (1,8)    4.0384     107.47     24     23
+   48  Cachalot Tranchées #otot2   B      (0,8)    0.0019     899.93     24     24
+   49  Crabe géant des Caraïbes …  R      (0,9)    7.6160      99.86     25     24
+   50  Cachalot Tranchées #otot2   B     (11,4)    0.0025     899.92     25     25
+   51  Crabe géant des Caraïbes …  R     (11,5)    5.8363      94.02     26     25
+   52  Cachalot Tranchées #otot2   B     (12,4)    0.0021     899.92     26     26
+   53  Crabe géant des Caraïbes …  R     (12,5)    4.6177      89.40     27     26
+   54  Cachalot Tranchées #otot2   B     (13,4)    0.0014     899.92     27     27
+   55  Crabe géant des Caraïbes …  R     (13,5)    0.0003      89.40     28     27
+
+======================================================================

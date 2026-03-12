@@ -1,0 +1,101 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 76
+  winner                      : Thon des Océans #GiantDad
+  player_R                    : Crabe géant des Caraïbes #RANKER_05
+  player_B                    : Thon des Océans #GiantDad
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 17.98
+  time_left_B                 : 88.83
+  time_used_R                 : 882.02
+  time_used_B                 : 811.17
+  avg_time_per_move_R         : 23.2109
+  avg_time_per_move_B         : 21.3465
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0008     900.00      1      0
+    2  Thon des Océans #GiantDad   B      (6,6)    0.0006     900.00      1      1
+    3  Crabe géant des Caraïbes …  R      (5,8)   63.2957     836.70      2      1
+    4  Thon des Océans #GiantDad   B      (6,8)   32.3936     867.61      2      2
+    5  Crabe géant des Caraïbes …  R      (6,7)   10.7151     825.99      3      2
+    6  Thon des Océans #GiantDad   B      (3,9)   40.0108     827.60      3      3
+    7  Crabe géant des Caraïbes …  R      (4,8)   65.1365     760.85      4      3
+    8  Thon des Océans #GiantDad   B      (3,8)   40.0010     787.59      4      4
+    9  Crabe géant des Caraïbes …  R     (3,10)   44.9141     715.94      5      4
+   10  Thon des Océans #GiantDad   B      (4,9)   28.8825     758.71      5      5
+   11  Crabe géant des Caraïbes …  R     (4,10)   65.1339     650.80      6      5
+   12  Thon des Océans #GiantDad   B      (9,6)   21.7860     736.93      6      6
+   13  Crabe géant des Caraïbes …  R     (0,12)   65.0957     585.71      7      6
+   14  Thon des Océans #GiantDad   B     (1,12)   17.1549     719.77      7      7
+   15  Crabe géant des Caraïbes …  R     (1,11)   12.3490     573.36      8      7
+   16  Thon des Océans #GiantDad   B      (5,9)   25.2514     694.52      8      8
+   17  Crabe géant des Caraïbes …  R     (5,10)   65.1535     508.21      9      8
+   18  Thon des Océans #GiantDad   B     (6,10)   21.3389     673.18      9      9
+   19  Crabe géant des Caraïbes …  R      (6,9)    6.9759     501.23     10      9
+   20  Thon des Océans #GiantDad   B      (8,8)   40.0046     633.18     10     10
+   21  Crabe géant des Caraïbes …  R      (7,9)   12.3858     488.84     11     10
+   22  Thon des Océans #GiantDad   B      (8,9)   40.0048     593.17     11     11
+   23  Crabe géant des Caraïbes …  R     (7,10)   65.1908     423.65     12     11
+   24  Thon des Océans #GiantDad   B     (8,10)   16.1894     576.98     12     12
+   25  Crabe géant des Caraïbes …  R      (9,5)   65.2636     358.39     13     12
+   26  Thon des Océans #GiantDad   B     (10,5)   40.0016     536.98     13     13
+   27  Crabe géant des Caraïbes …  R     (10,4)   59.7725     298.62     14     13
+   28  Thon des Océans #GiantDad   B     (12,3)   40.0074     496.97     14     14
+   29  Crabe géant des Caraïbes …  R     (12,2)   49.7739     248.84     15     14
+   30  Thon des Océans #GiantDad   B     (11,3)   40.0002     456.97     15     15
+   31  Crabe géant des Caraïbes …  R     (11,2)    5.4958     243.35     16     15
+   32  Thon des Océans #GiantDad   B      (8,6)   39.9168     417.06     16     16
+   33  Crabe géant des Caraïbes …  R      (8,5)   40.6176     202.73     17     16
+   34  Thon des Océans #GiantDad   B     (10,3)   36.0943     380.96     17     17
+   35  Crabe géant des Caraïbes …  R     (11,4)   33.9711     168.76     18     17
+   36  Thon des Océans #GiantDad   B      (7,6)   32.6547     348.31     18     18
+   37  Crabe géant des Caraïbes …  R     (7,11)   28.2649     140.49     19     18
+   38  Thon des Océans #GiantDad   B     (8,11)   21.2902     327.02     19     19
+   39  Crabe géant des Caraïbes …  R     (8,12)   23.4792     117.01     20     19
+   40  Thon des Océans #GiantDad   B     (7,12)   13.0479     313.97     20     20
+   41  Crabe géant des Caraïbes …  R      (6,5)   14.1058     102.91     21     20
+   42  Thon des Océans #GiantDad   B     (12,4)   12.2072     301.76     21     21
+   43  Crabe géant des Caraïbes …  R     (11,5)    8.1788      94.73     22     21
+   44  Thon des Océans #GiantDad   B      (7,5)   24.8868     276.87     22     22
+   45  Crabe géant des Caraïbes …  R      (8,7)   14.0102      80.72     23     22
+   46  Thon des Océans #GiantDad   B      (9,7)   22.6068     254.27     23     23
+   47  Crabe géant des Caraïbes …  R      (8,3)   12.1592      68.56     24     23
+   48  Thon des Océans #GiantDad   B      (7,4)    9.9858     244.28     24     24
+   49  Crabe géant des Caraïbes …  R      (7,3)    4.5506      64.01     25     24
+   50  Thon des Océans #GiantDad   B      (6,4)    8.6608     235.62     25     25
+   51  Crabe géant des Caraïbes …  R      (6,3)    5.5878      58.42     26     25
+   52  Thon des Océans #GiantDad   B     (10,2)   12.4112     223.21     26     26
+   53  Crabe géant des Caraïbes …  R      (8,4)    0.7257      57.70     27     26
+   54  Thon des Océans #GiantDad   B     (12,5)   17.4967     205.71     27     27
+   55  Crabe géant des Caraïbes …  R     (11,6)    4.2209      53.48     28     27
+   56  Thon des Océans #GiantDad   B      (5,3)   15.9556     189.76     28     28
+   57  Crabe géant des Caraïbes …  R      (5,4)    0.6996      52.78     29     28
+   58  Thon des Océans #GiantDad   B     (12,6)   14.5676     175.19     29     29
+   59  Crabe géant des Caraïbes …  R     (11,7)    4.6617      48.11     30     29
+   60  Thon des Océans #GiantDad   B     (12,7)   13.3019     161.89     30     30
+   61  Crabe géant des Caraïbes …  R     (11,8)    3.2716      44.84     31     30
+   62  Thon des Océans #GiantDad   B     (12,8)   12.1592     149.73     31     31
+   63  Crabe géant des Caraïbes …  R     (11,9)    5.0800      39.76     32     31
+   64  Thon des Océans #GiantDad   B     (12,9)   11.1273     138.60     32     32
+   65  Crabe géant des Caraïbes …  R    (11,10)    5.0634      34.70     33     32
+   66  Thon des Océans #GiantDad   B    (12,10)   10.1874     128.41     33     33
+   67  Crabe géant des Caraïbes …  R    (11,11)    5.0237      29.68     34     33
+   68  Thon des Océans #GiantDad   B    (12,11)    9.3315     119.08     34     34
+   69  Crabe géant des Caraïbes …  R     (10,1)    4.5861      25.09     35     34
+   70  Thon des Océans #GiantDad   B     (11,1)    8.5598     110.52     35     35
+   71  Crabe géant des Caraïbes …  R    (11,12)    3.8461      21.24     36     35
+   72  Thon des Océans #GiantDad   B    (12,12)    7.8498     102.67     36     36
+   73  Crabe géant des Caraïbes …  R     (12,0)    3.2578      17.99     37     36
+   74  Thon des Océans #GiantDad   B     (11,0)    7.2089      95.46     37     37
+   75  Crabe géant des Caraïbes …  R    (11,13)    0.0009      17.98     38     37
+   76  Thon des Océans #GiantDad   B    (12,13)    6.6296      88.83     38     38
+
+======================================================================

@@ -1,0 +1,66 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 41
+  winner                      : Crabe géant des Caraïbes #RANKER_04
+  player_R                    : Crabe géant des Caraïbes #RANKER_04
+  player_B                    : Serpent des Récifs coralliens #Obsidian Hex
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 84.13
+  time_left_B                 : 718.16
+  time_used_R                 : 815.87
+  time_used_B                 : 181.84
+  avg_time_per_move_R         : 38.8508
+  avg_time_per_move_B         : 9.0919
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0003     900.00      1      0
+    2  Serpent des Récifs corall…  B      (0,0)    9.0924     890.91      1      1
+    3  Crabe géant des Caraïbes …  R      (1,8)   65.2082     834.79      2      1
+    4  Serpent des Récifs corall…  B      (0,1)    9.0915     881.82      2      2
+    5  Crabe géant des Caraïbes …  R     (12,5)   65.1593     769.63      3      2
+    6  Serpent des Récifs corall…  B      (0,2)    9.0935     872.72      3      3
+    7  Crabe géant des Caraïbes …  R      (2,9)   65.0262     704.61      4      3
+    8  Serpent des Récifs corall…  B      (0,3)    9.0918     863.63      4      4
+    9  Crabe géant des Caraïbes …  R      (4,8)   65.0300     639.58      5      4
+   10  Serpent des Récifs corall…  B      (0,4)    9.0917     854.54      5      5
+   11  Crabe géant des Caraïbes …  R      (5,8)   65.1332     574.44      6      5
+   12  Serpent des Récifs corall…  B      (0,5)    9.0914     845.45      6      6
+   13  Crabe géant des Caraïbes …  R     (13,4)   65.0476     509.40      7      6
+   14  Serpent des Récifs corall…  B      (0,6)    9.0917     836.36      7      7
+   15  Crabe géant des Caraïbes …  R     (11,5)   65.0611     444.33      8      7
+   16  Serpent des Récifs corall…  B      (2,8)    9.0914     827.26      8      8
+   17  Crabe géant des Caraïbes …  R      (1,9)   37.2928     407.04      9      8
+   18  Serpent des Récifs corall…  B      (3,8)    9.0917     818.17      9      9
+   19  Crabe géant des Caraïbes …  R      (3,9)   27.0132     380.03     10      9
+   20  Serpent des Récifs corall…  B      (6,7)    9.0912     809.08     10     10
+   21  Crabe géant des Caraïbes …  R      (6,8)   28.6001     351.43     11     10
+   22  Serpent des Récifs corall…  B      (8,6)    9.0912     799.99     11     11
+   23  Crabe géant des Caraïbes …  R      (8,7)   34.9642     316.46     12     11
+   24  Serpent des Récifs corall…  B      (9,6)    9.0924     790.90     12     12
+   25  Crabe géant des Caraïbes …  R      (9,7)   52.8326     263.63     13     12
+   26  Serpent des Récifs corall…  B     (10,6)    9.0962     781.80     13     13
+   27  Crabe géant des Caraïbes …  R     (11,7)   44.0291     219.60     14     13
+   28  Serpent des Récifs corall…  B     (10,7)    9.0924     772.71     14     14
+   29  Crabe géant des Caraïbes …  R     (10,8)   36.6637     182.94     15     14
+   30  Serpent des Récifs corall…  B      (9,8)    9.0918     763.62     15     15
+   31  Crabe géant des Caraïbes …  R      (8,9)   20.9575     161.98     16     15
+   32  Serpent des Récifs corall…  B      (0,7)    9.0913     754.53     16     16
+   33  Crabe géant des Caraïbes …  R      (9,9)   27.1439     134.84     17     16
+   34  Serpent des Récifs corall…  B      (8,8)    9.0910     745.44     17     17
+   35  Crabe géant des Caraïbes …  R      (7,9)   22.5869     112.25     18     17
+   36  Serpent des Récifs corall…  B     (11,6)    9.0910     736.34     18     18
+   37  Crabe géant des Caraïbes …  R     (12,6)   14.0331      98.22     19     18
+   38  Serpent des Récifs corall…  B      (0,8)    9.0911     727.25     19     19
+   39  Crabe géant des Caraïbes …  R      (0,9)   14.0835      84.13     20     19
+   40  Serpent des Récifs corall…  B      (1,7)    9.0920     718.16     20     20
+   41  Crabe géant des Caraïbes …  R      (6,9)    0.0002      84.13     21     20
+
+======================================================================

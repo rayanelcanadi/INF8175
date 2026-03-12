@@ -1,0 +1,69 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 44
+  winner                      : Serpent des Marais #BlazingFastv10
+  player_R                    : Barracuda des Marais #TheHexKiller
+  player_B                    : Serpent des Marais #BlazingFastv10
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 257.89
+  time_left_B                 : 889.99
+  time_used_R                 : 642.11
+  time_used_B                 : 10.01
+  avg_time_per_move_R         : 29.187
+  avg_time_per_move_B         : 0.455
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Barracuda des Marais #The…  R      (7,6)   30.0013     870.00      1      0
+    2  Serpent des Marais #Blazi…  B      (7,7)    0.0003     900.00      1      1
+    3  Barracuda des Marais #The…  R      (8,6)   30.0014     840.00      2      1
+    4  Serpent des Marais #Blazi…  B      (6,6)    0.5003     899.50      2      2
+    5  Barracuda des Marais #The…  R      (6,7)   30.0008     810.00      3      2
+    6  Serpent des Marais #Blazi…  B      (5,7)    0.5004     899.00      3      3
+    7  Barracuda des Marais #The…  R      (5,8)   30.0016     779.99      4      3
+    8  Serpent des Marais #Blazi…  B      (4,8)    0.5002     898.50      4      4
+    9  Barracuda des Marais #The…  R      (4,9)   30.0010     749.99      5      4
+   10  Serpent des Marais #Blazi…  B      (3,9)    0.5003     898.00      5      5
+   11  Barracuda des Marais #The…  R     (3,10)   30.0006     719.99      6      5
+   12  Serpent des Marais #Blazi…  B     (2,10)    0.5003     897.50      6      6
+   13  Barracuda des Marais #The…  R     (2,11)   30.0006     689.99      7      6
+   14  Serpent des Marais #Blazi…  B     (1,11)    0.5011     897.00      7      7
+   15  Barracuda des Marais #The…  R     (1,12)   30.0013     659.99      8      7
+   16  Serpent des Marais #Blazi…  B      (9,6)    0.5006     896.50      8      8
+   17  Barracuda des Marais #The…  R     (0,12)   30.0012     629.99      9      8
+   18  Serpent des Marais #Blazi…  B      (9,5)    0.5003     896.00      9      9
+   19  Barracuda des Marais #The…  R      (9,4)   30.0019     599.99     10      9
+   20  Serpent des Marais #Blazi…  B     (10,4)    0.5004     895.50     10     10
+   21  Barracuda des Marais #The…  R     (10,3)   30.0016     569.99     11     10
+   22  Serpent des Marais #Blazi…  B      (8,5)    0.5005     895.00     11     11
+   23  Barracuda des Marais #The…  R      (6,8)   30.0011     539.99     12     11
+   24  Serpent des Marais #Blazi…  B     (11,3)    0.5003     894.49     12     12
+   25  Barracuda des Marais #The…  R      (7,5)   30.0004     509.99     13     12
+   26  Serpent des Marais #Blazi…  B     (11,2)    0.5008     893.99     13     13
+   27  Barracuda des Marais #The…  R      (8,7)   30.0011     479.98     14     13
+   28  Serpent des Marais #Blazi…  B      (9,7)    0.5002     893.49     14     14
+   29  Barracuda des Marais #The…  R      (8,4)   30.0008     449.98     15     14
+   30  Serpent des Marais #Blazi…  B     (11,1)    0.5008     892.99     15     15
+   31  Barracuda des Marais #The…  R      (8,8)   30.0011     419.98     16     15
+   32  Serpent des Marais #Blazi…  B      (9,8)    0.5005     892.49     16     16
+   33  Barracuda des Marais #The…  R      (8,9)   30.0004     389.98     17     16
+   34  Serpent des Marais #Blazi…  B      (9,9)    0.5006     891.99     17     17
+   35  Barracuda des Marais #The…  R     (8,10)   30.0003     359.98     18     17
+   36  Serpent des Marais #Blazi…  B     (9,10)    0.5006     891.49     18     18
+   37  Barracuda des Marais #The…  R     (8,11)   28.7998     331.18     19     18
+   38  Serpent des Marais #Blazi…  B     (9,11)    0.5004     890.99     19     19
+   39  Barracuda des Marais #The…  R     (8,12)   26.4946     304.69     20     19
+   40  Serpent des Marais #Blazi…  B     (9,12)    0.5004     890.49     20     20
+   41  Barracuda des Marais #The…  R     (8,13)   24.3759     280.31     21     20
+   42  Serpent des Marais #Blazi…  B     (9,13)    0.5002     889.99     21     21
+   43  Barracuda des Marais #The…  R      (7,8)   22.4249     257.89     22     21
+   44  Serpent des Marais #Blazi…  B     (11,0)    0.0003     889.99     22     22
+
+======================================================================

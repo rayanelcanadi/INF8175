@@ -1,0 +1,71 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 46
+  winner                      : Crabe géant des Caraïbes #RANKER_04
+  player_R                    : Méduse Tranchées #Faraday
+  player_B                    : Crabe géant des Caraïbes #RANKER_04
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 853.96
+  time_left_B                 : 126.61
+  time_used_R                 : 46.04
+  time_used_B                 : 773.39
+  avg_time_per_move_R         : 2.0017
+  avg_time_per_move_B         : 33.6258
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Méduse Tranchées #Faraday   R      (6,6)    2.0009     898.00      1      0
+    2  Crabe géant des Caraïbes …  B      (7,7)    0.0004     900.00      1      1
+    3  Méduse Tranchées #Faraday   R      (8,5)    2.0006     896.00      2      1
+    4  Crabe géant des Caraïbes …  B      (9,5)   65.1169     834.88      2      2
+    5  Méduse Tranchées #Faraday   R      (9,4)    2.0051     893.99      3      2
+    6  Crabe géant des Caraïbes …  B     (10,4)   65.0462     769.84      3      3
+    7  Méduse Tranchées #Faraday   R     (10,3)    2.0015     891.99      4      3
+    8  Crabe géant des Caraïbes …  B     (11,3)   65.0217     704.81      4      4
+    9  Méduse Tranchées #Faraday   R     (11,2)    2.0024     889.99      5      4
+   10  Crabe géant des Caraïbes …  B     (12,2)   65.0384     639.78      5      5
+   11  Méduse Tranchées #Faraday   R     (12,1)    2.0025     887.99      6      5
+   12  Crabe géant des Caraïbes …  B     (13,1)   65.1555     574.62      6      6
+   13  Méduse Tranchées #Faraday   R     (13,0)    2.0007     885.99      7      6
+   14  Crabe géant des Caraïbes …  B      (7,5)   65.0222     509.60      7      7
+   15  Méduse Tranchées #Faraday   R      (7,6)    2.0003     883.99      8      7
+   16  Crabe géant des Caraïbes …  B      (4,7)   62.6657     446.93      8      8
+   17  Méduse Tranchées #Faraday   R      (4,8)    2.0022     881.98      9      8
+   18  Crabe géant des Caraïbes …  B      (5,7)    8.2671     438.67      9      9
+   19  Méduse Tranchées #Faraday   R      (5,8)    2.0029     879.98     10      9
+   20  Crabe géant des Caraïbes …  B      (6,7)    3.1248     435.54     10     10
+   21  Méduse Tranchées #Faraday   R      (4,6)    2.0004     877.98     11     10
+   22  Crabe géant des Caraïbes …  B      (5,6)    0.5488     434.99     11     11
+   23  Méduse Tranchées #Faraday   R      (5,5)    2.0025     875.98     12     11
+   24  Crabe géant des Caraïbes …  B      (6,5)    0.4842     434.51     12     12
+   25  Méduse Tranchées #Faraday   R      (6,4)    2.0033     873.97     13     12
+   26  Crabe géant des Caraïbes …  B      (7,4)   65.1010     369.41     13     13
+   27  Méduse Tranchées #Faraday   R      (2,9)    2.0027     871.97     14     13
+   28  Crabe géant des Caraïbes …  B      (7,3)   61.6959     307.71     14     14
+   29  Méduse Tranchées #Faraday   R      (7,2)    2.0010     869.97     15     14
+   30  Crabe géant des Caraïbes …  B      (8,2)   51.4535     256.26     15     15
+   31  Méduse Tranchées #Faraday   R      (8,1)    2.0009     867.97     16     15
+   32  Crabe géant des Caraïbes …  B      (9,1)   42.8422     213.42     16     16
+   33  Méduse Tranchées #Faraday   R      (9,0)    2.0015     865.97     17     16
+   34  Crabe géant des Caraïbes …  B     (10,0)   35.6125     177.80     17     17
+   35  Méduse Tranchées #Faraday   R      (8,6)    2.0002     863.97     18     17
+   36  Crabe géant des Caraïbes …  B      (7,8)   29.6448     148.16     18     18
+   37  Méduse Tranchées #Faraday   R      (7,9)    2.0005     861.97     19     18
+   38  Crabe géant des Caraïbes …  B      (6,9)    2.8147     145.34     19     19
+   39  Méduse Tranchées #Faraday   R     (6,10)    2.0006     859.97     20     19
+   40  Crabe géant des Caraïbes …  B     (5,10)    9.1763     136.17     20     20
+   41  Méduse Tranchées #Faraday   R     (5,11)    2.0001     857.97     21     20
+   42  Crabe géant des Caraïbes …  B     (4,11)    7.2213     128.95     21     21
+   43  Méduse Tranchées #Faraday   R     (4,12)    2.0020     855.97     22     21
+   44  Crabe géant des Caraïbes …  B     (3,12)    2.3384     126.61     22     22
+   45  Méduse Tranchées #Faraday   R     (2,13)    2.0034     853.96     23     22
+   46  Crabe géant des Caraïbes …  B     (3,13)    0.0002     126.61     23     23
+
+======================================================================

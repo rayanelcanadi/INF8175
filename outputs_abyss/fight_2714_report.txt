@@ -1,0 +1,53 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 28
+  winner                      : Serpent des Marais #BlazingFastv10
+  player_R                    : Cachalot Tranchées #otot2
+  player_B                    : Serpent des Marais #BlazingFastv10
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 899.94
+  time_left_B                 : 893.99
+  time_used_R                 : 0.06
+  time_used_B                 : 6.01
+  avg_time_per_move_R         : 0.0044
+  avg_time_per_move_B         : 0.4292
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Cachalot Tranchées #otot2   R      (7,7)    0.0015     900.00      1      0
+    2  Serpent des Marais #Blazi…  B      (7,6)    0.0004     900.00      1      1
+    3  Cachalot Tranchées #otot2   R      (7,8)    0.0000     900.00      2      1
+    4  Serpent des Marais #Blazi…  B      (6,7)    0.5005     899.50      2      2
+    5  Cachalot Tranchées #otot2   R      (0,6)    0.0005     900.00      3      2
+    6  Serpent des Marais #Blazi…  B      (6,8)    0.5007     899.00      3      3
+    7  Cachalot Tranchées #otot2   R      (7,5)    0.0095     899.99      4      3
+    8  Serpent des Marais #Blazi…  B      (8,5)    0.5014     898.50      4      4
+    9  Cachalot Tranchées #otot2   R      (8,4)    0.0075     899.98      5      4
+   10  Serpent des Marais #Blazi…  B      (9,4)    0.5009     898.00      5      5
+   11  Cachalot Tranchées #otot2   R      (9,3)    0.0087     899.97      6      5
+   12  Serpent des Marais #Blazi…  B     (10,3)    0.5009     897.50      6      6
+   13  Cachalot Tranchées #otot2   R     (10,2)    0.0056     899.97      7      6
+   14  Serpent des Marais #Blazi…  B     (11,2)    0.5009     896.99      7      7
+   15  Cachalot Tranchées #otot2   R     (11,1)    0.0048     899.96      8      7
+   16  Serpent des Marais #Blazi…  B     (12,1)    0.5012     896.49      8      8
+   17  Cachalot Tranchées #otot2   R     (12,0)    0.0042     899.96      9      8
+   18  Serpent des Marais #Blazi…  B     (13,0)    0.5003     895.99      9      9
+   19  Cachalot Tranchées #otot2   R      (5,9)    0.0052     899.95     10      9
+   20  Serpent des Marais #Blazi…  B      (6,9)    0.5009     895.49     10     10
+   21  Cachalot Tranchées #otot2   R     (5,10)    0.0045     899.95     11     10
+   22  Serpent des Marais #Blazi…  B     (6,10)    0.5002     894.99     11     11
+   23  Cachalot Tranchées #otot2   R     (5,11)    0.0039     899.94     12     11
+   24  Serpent des Marais #Blazi…  B     (6,11)    0.5000     894.49     12     12
+   25  Cachalot Tranchées #otot2   R     (5,12)    0.0032     899.94     13     12
+   26  Serpent des Marais #Blazi…  B     (6,12)    0.5005     893.99     13     13
+   27  Cachalot Tranchées #otot2   R     (5,13)    0.0021     899.94     14     13
+   28  Serpent des Marais #Blazi…  B     (6,13)    0.0004     893.99     14     14
+
+======================================================================

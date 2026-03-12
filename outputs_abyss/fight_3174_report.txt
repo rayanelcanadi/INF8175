@@ -1,0 +1,91 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 66
+  winner                      : Thon des Océans #GiantDad
+  player_R                    : Serpent des Marais #BlazingFastv10
+  player_B                    : Thon des Océans #GiantDad
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 692.99
+  time_left_B                 : 110.43
+  time_used_R                 : 207.01
+  time_used_B                 : 789.57
+  avg_time_per_move_R         : 6.2731
+  avg_time_per_move_B         : 23.9264
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R      (7,7)    0.0004     900.00      1      0
+    2  Thon des Océans #GiantDad   B      (6,6)    0.0006     900.00      1      1
+    3  Serpent des Marais #Blazi…  R      (4,5)   10.1345     889.87      2      1
+    4  Thon des Océans #GiantDad   B      (5,8)   40.0120     859.99      2      2
+    5  Serpent des Marais #Blazi…  R      (5,7)    1.2178     888.65      3      2
+    6  Thon des Océans #GiantDad   B      (6,7)   35.6114     824.38      3      3
+    7  Serpent des Marais #Blazi…  R      (3,3)   10.0753     878.57      4      3
+    8  Thon des Océans #GiantDad   B      (7,3)   40.0133     784.36      4      4
+    9  Serpent des Marais #Blazi…  R      (6,8)   10.1375     868.43      5      4
+   10  Thon des Océans #GiantDad   B     (4,10)   31.9154     752.45      5      5
+   11  Serpent des Marais #Blazi…  R      (4,9)    0.8327     867.60      6      5
+   12  Thon des Océans #GiantDad   B      (5,9)   40.0065     712.44      6      6
+   13  Serpent des Marais #Blazi…  R      (5,3)   10.0371     857.56      7      6
+   14  Thon des Océans #GiantDad   B      (8,1)   32.6849     679.76      7      7
+   15  Serpent des Marais #Blazi…  R      (7,4)   14.0939     843.47      8      7
+   16  Thon des Océans #GiantDad   B      (9,3)   19.0142     660.74      8      8
+   17  Serpent des Marais #Blazi…  R      (6,4)   13.3410     830.13      9      8
+   18  Thon des Océans #GiantDad   B      (8,4)   40.0002     620.74      9      9
+   19  Serpent des Marais #Blazi…  R      (7,5)    0.9113     829.22     10      9
+   20  Thon des Océans #GiantDad   B      (5,4)   40.0088     580.73     10     10
+   21  Serpent des Marais #Blazi…  R      (5,5)    6.1005     823.12     11     10
+   22  Thon des Océans #GiantDad   B      (9,5)   40.0025     540.73     11     11
+   23  Serpent des Marais #Blazi…  R      (8,5)   14.1176     809.00     12     11
+   24  Thon des Océans #GiantDad   B      (7,6)   28.4420     512.29     12     12
+   25  Serpent des Marais #Blazi…  R      (9,4)    4.6544     804.35     13     12
+   26  Thon des Océans #GiantDad   B     (11,3)   40.0070     472.28     13     13
+   27  Serpent des Marais #Blazi…  R     (10,4)    7.3479     797.00     14     13
+   28  Thon des Océans #GiantDad   B     (12,4)   22.1506     450.13     14     14
+   29  Serpent des Marais #Blazi…  R     (11,4)    8.0769     788.92     15     14
+   30  Thon des Océans #GiantDad   B     (13,2)   34.1258     416.00     15     15
+   31  Serpent des Marais #Blazi…  R     (11,5)    8.0388     780.88     16     15
+   32  Thon des Océans #GiantDad   B     (12,5)   35.3001     380.70     16     16
+   33  Serpent des Marais #Blazi…  R     (11,6)    7.6354     773.25     17     16
+   34  Thon des Océans #GiantDad   B     (12,6)   31.6671     349.04     17     17
+   35  Serpent des Marais #Blazi…  R     (12,3)    8.0670     765.18     18     17
+   36  Thon des Océans #GiantDad   B     (13,3)   29.9213     319.12     18     18
+   37  Serpent des Marais #Blazi…  R     (12,7)    8.0955     757.08     19     18
+   38  Thon des Océans #GiantDad   B     (11,7)   23.2186     295.90     19     19
+   39  Serpent des Marais #Blazi…  R     (13,1)    7.3734     749.71     20     19
+   40  Thon des Océans #GiantDad   B     (12,2)   24.8862     271.01     20     20
+   41  Serpent des Marais #Blazi…  R     (12,1)    8.0704     741.64     21     20
+   42  Thon des Océans #GiantDad   B     (10,3)   22.5692     248.44     21     21
+   43  Serpent des Marais #Blazi…  R     (10,8)    0.4325     741.21     22     21
+   44  Thon des Océans #GiantDad   B     (11,8)   12.3675     236.07     22     22
+   45  Serpent des Marais #Blazi…  R      (8,3)    8.0249     733.18     23     22
+   46  Thon des Océans #GiantDad   B     (11,1)    9.0717     227.00     23     23
+   47  Serpent des Marais #Blazi…  R     (11,2)    0.6819     732.50     24     23
+   48  Thon des Océans #GiantDad   B     (10,2)   18.3509     208.65     24     24
+   49  Serpent des Marais #Blazi…  R     (11,0)    8.0116     724.49     25     24
+   50  Thon des Océans #GiantDad   B     (12,0)    8.1217     200.53     25     25
+   51  Serpent des Marais #Blazi…  R     (11,9)    3.5354     720.95     26     25
+   52  Thon des Océans #GiantDad   B     (10,9)    9.2050     191.33     26     26
+   53  Serpent des Marais #Blazi…  R     (3,13)    3.1761     717.78     27     26
+   54  Thon des Océans #GiantDad   B     (9,11)   14.9979     176.33     27     27
+   55  Serpent des Marais #Blazi…  R     (9,10)    8.0477     709.73     28     27
+   56  Thon des Océans #GiantDad   B    (10,10)   13.1445     163.18     28     28
+   57  Serpent des Marais #Blazi…  R     (8,12)    0.2921     709.44     29     28
+   58  Thon des Océans #GiantDad   B    (10,12)   12.5220     150.66     29     29
+   59  Serpent des Marais #Blazi…  R     (9,12)    8.1202     701.32     30     29
+   60  Thon des Océans #GiantDad   B     (7,12)   11.4441     139.22     30     30
+   61  Serpent des Marais #Blazi…  R    (10,11)    8.1296     693.19     31     30
+   62  Thon des Océans #GiantDad   B    (11,10)   10.4593     128.76     31     31
+   63  Serpent des Marais #Blazi…  R     (6,13)    0.1992     692.99     32     31
+   64  Thon des Océans #GiantDad   B    (11,11)    9.5685     119.19     32     32
+   65  Serpent des Marais #Blazi…  R     (9,13)    0.0010     692.99     33     32
+   66  Thon des Océans #GiantDad   B    (10,13)    8.7614     110.43     33     33
+
+======================================================================

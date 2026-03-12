@@ -1,0 +1,127 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 102
+  winner                      : Cachalot de l'Atlantide #SmarterAgentElectric
+  player_R                    : Crabe géant des Caraïbes #RANKER_01
+  player_B                    : Cachalot de l'Atlantide #SmarterAgentElectric
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 46.77
+  time_left_B                 : 345.36
+  time_used_R                 : 853.23
+  time_used_B                 : 554.64
+  avg_time_per_move_R         : 16.73
+  avg_time_per_move_B         : 10.8752
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0003     900.00      1      0
+    2  Cachalot de l'Atlantide #…  B      (6,6)    0.0002     900.00      1      1
+    3  Crabe géant des Caraïbes …  R      (5,8)   40.0875     859.91      2      1
+    4  Cachalot de l'Atlantide #…  B      (7,4)    0.0001     900.00      2      2
+    5  Crabe géant des Caraïbes …  R      (4,8)   40.0294     819.88      3      2
+    6  Cachalot de l'Atlantide #…  B      (8,7)   17.7011     882.30      3      3
+    7  Crabe géant des Caraïbes …  R      (8,6)   22.4047     797.48      4      3
+    8  Cachalot de l'Atlantide #…  B     (10,5)   17.3762     864.92      4      4
+    9  Crabe géant des Caraïbes …  R      (9,6)   40.0855     757.39      5      4
+   10  Cachalot de l'Atlantide #…  B     (10,6)   17.0065     847.92      5      5
+   11  Crabe géant des Caraïbes …  R     (10,4)   40.0459     717.35      6      5
+   12  Cachalot de l'Atlantide #…  B      (9,5)   16.6844     831.23      6      6
+   13  Crabe géant des Caraïbes …  R      (9,7)   40.0907     677.26      7      6
+   14  Cachalot de l'Atlantide #…  B     (11,7)   16.3528     814.88      7      7
+   15  Crabe géant des Caraïbes …  R     (10,7)   40.1348     637.12      8      7
+   16  Cachalot de l'Atlantide #…  B      (6,8)   16.1655     798.71      8      8
+   17  Crabe géant des Caraïbes …  R      (6,7)    2.5864     634.53      9      8
+   18  Cachalot de l'Atlantide #…  B     (11,6)   15.7280     782.99      9      9
+   19  Crabe géant des Caraïbes …  R     (10,8)    2.0033     632.53     10      9
+   20  Cachalot de l'Atlantide #…  B     (11,8)   15.4421     767.54     10     10
+   21  Crabe géant des Caraïbes …  R    (10,10)   40.1294     592.40     11     10
+   22  Cachalot de l'Atlantide #…  B     (10,9)   15.1973     752.35     11     11
+   23  Crabe géant des Caraïbes …  R     (9,10)    1.2554     591.15     12     11
+   24  Cachalot de l'Atlantide #…  B      (9,9)   14.8190     737.53     12     12
+   25  Crabe géant des Caraïbes …  R     (8,10)   19.9157     571.23     13     12
+   26  Cachalot de l'Atlantide #…  B    (11,10)   14.4946     723.03     13     13
+   27  Crabe géant des Caraïbes …  R     (11,9)    2.7703     568.46     14     13
+   28  Cachalot de l'Atlantide #…  B      (8,9)   14.2634     708.77     14     14
+   29  Crabe géant des Caraïbes …  R     (7,10)    1.5842     566.88     15     14
+   30  Cachalot de l'Atlantide #…  B     (13,8)   13.9854     694.78     15     15
+   31  Crabe géant des Caraïbes …  R      (7,9)   15.3765     551.50     16     15
+   32  Cachalot de l'Atlantide #…  B      (9,3)   13.6168     681.17     16     16
+   33  Crabe géant des Caraïbes …  R     (12,9)   40.2076     511.29     17     16
+   34  Cachalot de l'Atlantide #…  B     (13,9)   13.4113     667.76     17     17
+   35  Crabe géant des Caraïbes …  R     (12,8)   40.1263     471.17     18     17
+   36  Cachalot de l'Atlantide #…  B     (13,7)   13.1667     654.59     18     18
+   37  Crabe géant des Caraïbes …  R     (12,7)    2.8380     468.33     19     18
+   38  Cachalot de l'Atlantide #…  B     (13,6)   12.8793     641.71     19     19
+   39  Crabe géant des Caraïbes …  R     (12,6)    2.3738     465.95     20     19
+   40  Cachalot de l'Atlantide #…  B     (13,5)   12.6832     629.03     20     20
+   41  Crabe géant des Caraïbes …  R     (12,5)   40.1725     425.78     21     20
+   42  Cachalot de l'Atlantide #…  B     (13,4)   12.3055     616.72     21     21
+   43  Crabe géant des Caraïbes …  R    (12,10)   40.0916     385.69     22     21
+   44  Cachalot de l'Atlantide #…  B    (13,10)   12.1190     604.60     22     22
+   45  Crabe géant des Caraïbes …  R     (13,3)    0.8245     384.87     23     22
+   46  Cachalot de l'Atlantide #…  B     (12,4)   11.8900     592.71     23     23
+   47  Crabe géant des Caraïbes …  R     (12,3)   40.0885     344.78     24     23
+   48  Cachalot de l'Atlantide #…  B      (8,5)   11.6499     581.06     24     24
+   49  Crabe géant des Caraïbes …  R     (11,5)   40.1621     304.62     25     24
+   50  Cachalot de l'Atlantide #…  B     (11,4)   11.4470     569.61     25     25
+   51  Crabe géant des Caraïbes …  R    (12,12)   38.2402     266.38     26     25
+   52  Cachalot de l'Atlantide #…  B    (12,11)   11.1002     558.51     26     26
+   53  Crabe géant des Caraïbes …  R    (11,12)    0.5407     265.83     27     26
+   54  Cachalot de l'Atlantide #…  B    (11,11)   11.0048     547.51     27     27
+   55  Crabe géant des Caraïbes …  R    (10,12)    0.4245     265.41     28     27
+   56  Cachalot de l'Atlantide #…  B    (10,11)   10.7166     536.79     28     28
+   57  Crabe géant des Caraïbes …  R     (9,12)    0.6404     264.77     29     28
+   58  Cachalot de l'Atlantide #…  B     (9,11)   10.5459     526.25     29     29
+   59  Crabe géant des Caraïbes …  R     (8,12)    0.8671     263.90     30     29
+   60  Cachalot de l'Atlantide #…  B     (8,11)   10.3296     515.92     30     30
+   61  Crabe géant des Caraïbes …  R     (7,12)    0.7584     263.14     31     30
+   62  Cachalot de l'Atlantide #…  B     (7,11)   10.0850     505.83     31     31
+   63  Crabe géant des Caraïbes …  R     (6,12)    0.7586     262.39     32     31
+   64  Cachalot de l'Atlantide #…  B     (6,11)    9.9371     495.90     32     32
+   65  Crabe géant des Caraïbes …  R     (5,12)    3.1365     259.25     33     32
+   66  Cachalot de l'Atlantide #…  B     (3,13)    9.7548     486.14     33     33
+   67  Crabe géant des Caraïbes …  R     (5,11)    8.5385     250.71     34     33
+   68  Cachalot de l'Atlantide #…  B     (4,11)    9.4306     476.71     34     34
+   69  Crabe géant des Caraïbes …  R     (5,10)   31.4229     219.29     35     34
+   70  Cachalot de l'Atlantide #…  B     (3,10)    9.3319     467.38     35     35
+   71  Crabe géant des Caraïbes …  R    (13,12)    2.4801     216.81     36     35
+   72  Cachalot de l'Atlantide #…  B      (3,8)    9.1010     458.28     36     36
+   73  Crabe géant des Caraïbes …  R     (4,10)    3.4031     213.40     37     36
+   74  Cachalot de l'Atlantide #…  B     (3,11)    8.9296     449.35     37     37
+   75  Crabe géant des Caraïbes …  R      (3,9)    1.8921     211.51     38     37
+   76  Cachalot de l'Atlantide #…  B     (1,10)    8.6969     440.65     38     38
+   77  Crabe géant des Caraïbes …  R     (2,10)   26.4839     185.03     39     38
+   78  Cachalot de l'Atlantide #…  B     (1,11)    8.5839     432.07     39     39
+   79  Crabe géant des Caraïbes …  R      (2,9)   23.1559     161.87     40     39
+   80  Cachalot de l'Atlantide #…  B      (1,9)    8.3743     423.69     40     40
+   81  Crabe géant des Caraïbes …  R      (2,8)   20.2685     141.60     41     40
+   82  Cachalot de l'Atlantide #…  B      (1,8)    8.2160     415.48     41     41
+   83  Crabe géant des Caraïbes …  R      (2,7)   17.7528     123.85     42     41
+   84  Cachalot de l'Atlantide #…  B      (1,7)    8.0684     407.41     42     42
+   85  Crabe géant des Caraïbes …  R      (2,6)   15.4930     108.36     43     42
+   86  Cachalot de l'Atlantide #…  B      (1,6)    7.8810     399.53     43     43
+   87  Crabe géant des Caraïbes …  R      (2,5)   10.0488      98.31     44     43
+   88  Cachalot de l'Atlantide #…  B      (1,5)    7.7869     391.74     44     44
+   89  Crabe géant des Caraïbes …  R     (2,11)   10.0166      88.29     45     44
+   90  Cachalot de l'Atlantide #…  B     (1,12)    7.6476     384.09     45     45
+   91  Crabe géant des Caraïbes …  R      (2,4)   10.0105      78.28     46     45
+   92  Cachalot de l'Atlantide #…  B      (1,4)    7.3935     376.70     46     46
+   93  Crabe géant des Caraïbes …  R      (2,3)    9.4649      68.82     47     46
+   94  Cachalot de l'Atlantide #…  B      (1,3)    7.3134     369.39     47     47
+   95  Crabe géant des Caraïbes …  R      (2,2)    8.3340      60.48     48     47
+   96  Cachalot de l'Atlantide #…  B      (1,2)    7.2175     362.17     48     48
+   97  Crabe géant des Caraïbes …  R      (2,1)    7.3182      53.17     49     48
+   98  Cachalot de l'Atlantide #…  B      (1,1)    7.0706     355.10     49     49
+   99  Crabe géant des Caraïbes …  R     (1,13)    6.3949      46.77     50     49
+  100  Cachalot de l'Atlantide #…  B     (0,13)    6.8913     348.21     50     50
+  101  Crabe géant des Caraïbes …  R      (1,0)    0.0007      46.77     51     50
+  102  Cachalot de l'Atlantide #…  B      (2,0)    2.8425     345.36     51     51
+
+======================================================================

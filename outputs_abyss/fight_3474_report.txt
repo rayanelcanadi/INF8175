@@ -1,0 +1,56 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 31
+  winner                      : Crabe géant des Caraïbes #RANKER_07
+  player_R                    : Crabe géant des Caraïbes #RANKER_07
+  player_B                    : Requin des Océans #Agent crash pas pitié
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 299.32
+  time_left_B                 : 869.87
+  time_used_R                 : 600.68
+  time_used_B                 : 30.13
+  avg_time_per_move_R         : 37.5427
+  avg_time_per_move_B         : 2.009
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0004     900.00      1      0
+    2  Requin des Océans #Agent …  B      (0,0)    2.9051     897.09      1      1
+    3  Crabe géant des Caraïbes …  R      (3,6)   42.9132     857.09      2      1
+    4  Requin des Océans #Agent …  B      (0,1)    2.7751     894.32      2      2
+    5  Crabe géant des Caraïbes …  R      (5,6)   42.9968     814.09      3      2
+    6  Requin des Océans #Agent …  B      (0,2)    2.6637     891.66      3      3
+    7  Crabe géant des Caraïbes …  R      (8,5)   42.8837     771.21      4      3
+    8  Requin des Océans #Agent …  B      (0,3)    2.4858     889.17      4      4
+    9  Crabe géant des Caraïbes …  R      (9,5)   43.0142     728.19      5      4
+   10  Requin des Océans #Agent …  B      (0,4)    2.3598     886.81      5      5
+   11  Crabe géant des Caraïbes …  R      (3,7)   42.8492     685.34      6      5
+   12  Requin des Océans #Agent …  B      (0,5)    2.2479     884.56      6      6
+   13  Crabe géant des Caraïbes …  R     (12,3)   42.8579     642.48      7      6
+   14  Requin des Océans #Agent …  B      (0,6)    2.0690     882.49      7      7
+   15  Crabe géant des Caraïbes …  R      (1,7)   43.0527     599.43      8      7
+   16  Requin des Océans #Agent …  B      (0,9)    1.9588     880.53      8      8
+   17  Crabe géant des Caraïbes …  R      (0,8)   42.8434     556.59      9      8
+   18  Requin des Océans #Agent …  B     (0,11)    1.9689     878.57      9      9
+   19  Crabe géant des Caraïbes …  R      (7,5)   42.9681     513.62     10      9
+   20  Requin des Océans #Agent …  B     (0,12)    1.7554     876.81     10     10
+   21  Crabe géant des Caraïbes …  R     (11,4)   42.9276     470.69     11     10
+   22  Requin des Océans #Agent …  B     (0,13)    1.4743     875.34     11     11
+   23  Crabe géant des Caraïbes …  R      (4,7)   42.8171     427.88     12     11
+   24  Requin des Océans #Agent …  B      (1,6)    1.2422     874.09     12     12
+   25  Crabe géant des Caraïbes …  R      (2,7)   42.9485     384.93     13     12
+   26  Requin des Océans #Agent …  B     (1,10)    1.6029     872.49     13     13
+   27  Crabe géant des Caraïbes …  R     (13,3)   42.8280     342.10     14     13
+   28  Requin des Océans #Agent …  B      (2,9)    1.2634     871.23     14     14
+   29  Crabe géant des Caraïbes …  R      (6,6)   42.7820     299.32     15     14
+   30  Requin des Océans #Agent …  B      (3,8)    1.3623     869.87     15     15
+   31  Crabe géant des Caraïbes …  R     (10,4)    0.0003     299.32     16     15
+
+======================================================================

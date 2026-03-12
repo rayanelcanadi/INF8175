@@ -1,0 +1,103 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 78
+  winner                      : Méduse Tranchées #Albert
+  player_R                    : Serpent des Marais #Blazingfastv9
+  player_B                    : Méduse Tranchées #Albert
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 899.36
+  time_left_B                 : 538.11
+  time_used_R                 : 0.64
+  time_used_B                 : 361.89
+  avg_time_per_move_R         : 0.0165
+  avg_time_per_move_B         : 9.2791
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R      (7,7)    0.0003     900.00      1      0
+    2  Méduse Tranchées #Albert    B      (6,9)    9.2786     890.72      1      1
+    3  Serpent des Marais #Blazi…  R     (2,13)    0.0069     899.99      2      1
+    4  Méduse Tranchées #Albert    B     (5,11)    9.2788     881.44      2      2
+    5  Serpent des Marais #Blazi…  R     (3,13)    0.0049     899.99      3      2
+    6  Méduse Tranchées #Albert    B     (5,12)    9.2791     872.16      3      3
+    7  Serpent des Marais #Blazi…  R     (4,13)    0.0064     899.98      4      3
+    8  Méduse Tranchées #Albert    B      (6,8)    9.2802     862.88      4      4
+    9  Serpent des Marais #Blazi…  R     (5,13)    0.0059     899.98      5      4
+   10  Méduse Tranchées #Albert    B     (6,12)    9.2796     853.60      5      5
+   11  Serpent des Marais #Blazi…  R     (6,13)    0.0076     899.97      6      5
+   12  Méduse Tranchées #Albert    B     (7,12)    9.2801     844.32      6      6
+   13  Serpent des Marais #Blazi…  R     (7,13)    0.0082     899.96      7      6
+   14  Méduse Tranchées #Albert    B     (8,12)    9.2802     835.04      7      7
+   15  Serpent des Marais #Blazi…  R     (8,13)    0.0092     899.95      8      7
+   16  Méduse Tranchées #Albert    B     (9,12)    9.2797     825.76      8      8
+   17  Serpent des Marais #Blazi…  R     (9,13)    0.0095     899.94      9      8
+   18  Méduse Tranchées #Albert    B    (10,12)    9.2789     816.48      9      9
+   19  Serpent des Marais #Blazi…  R    (10,13)    0.0077     899.93     10      9
+   20  Méduse Tranchées #Albert    B    (11,12)    9.2796     807.21     10     10
+   21  Serpent des Marais #Blazi…  R    (11,13)    0.0278     899.91     11     10
+   22  Méduse Tranchées #Albert    B    (12,12)    9.2785     797.93     11     11
+   23  Serpent des Marais #Blazi…  R    (12,13)    0.0118     899.89     12     11
+   24  Méduse Tranchées #Albert    B     (4,12)    9.2784     788.65     12     12
+   25  Serpent des Marais #Blazi…  R    (13,13)    0.0127     899.88     13     12
+   26  Méduse Tranchées #Albert    B     (1,13)    9.2795     779.37     13     13
+   27  Serpent des Marais #Blazi…  R     (2,12)    0.0135     899.87     14     13
+   28  Méduse Tranchées #Albert    B     (1,12)    9.2795     770.09     14     14
+   29  Serpent des Marais #Blazi…  R     (1,11)    0.0134     899.85     15     14
+   30  Méduse Tranchées #Albert    B     (2,11)    9.2799     760.81     15     15
+   31  Serpent des Marais #Blazi…  R     (2,10)    0.0137     899.84     16     15
+   32  Méduse Tranchées #Albert    B     (3,11)    9.2789     751.53     16     16
+   33  Serpent des Marais #Blazi…  R     (3,12)    0.0162     899.82     17     16
+   34  Méduse Tranchées #Albert    B     (4,11)    9.2789     742.25     17     17
+   35  Serpent des Marais #Blazi…  R     (5,10)    0.0165     899.81     18     17
+   36  Méduse Tranchées #Albert    B     (7,10)    9.2796     732.97     18     18
+   37  Serpent des Marais #Blazi…  R     (6,10)    0.0173     899.79     19     18
+   38  Méduse Tranchées #Albert    B      (7,9)    9.2782     723.69     19     19
+   39  Serpent des Marais #Blazi…  R     (6,11)    0.0153     899.78     20     19
+   40  Méduse Tranchées #Albert    B     (7,11)    9.2790     714.41     20     20
+   41  Serpent des Marais #Blazi…  R      (6,7)    0.0186     899.76     21     20
+   42  Méduse Tranchées #Albert    B     (8,10)    9.2797     705.14     21     21
+   43  Serpent des Marais #Blazi…  R      (5,8)    0.0198     899.74     22     21
+   44  Méduse Tranchées #Albert    B      (8,7)    9.2795     695.86     22     22
+   45  Serpent des Marais #Blazi…  R      (7,8)    0.0191     899.72     23     22
+   46  Méduse Tranchées #Albert    B      (8,8)    9.2787     686.58     23     23
+   47  Serpent des Marais #Blazi…  R      (8,6)    0.0200     899.70     24     23
+   48  Méduse Tranchées #Albert    B      (9,6)    9.2796     677.30     24     24
+   49  Serpent des Marais #Blazi…  R      (9,5)    0.0193     899.68     25     24
+   50  Méduse Tranchées #Albert    B     (10,5)    9.2798     668.02     25     25
+   51  Serpent des Marais #Blazi…  R     (10,4)    0.0237     899.65     26     25
+   52  Méduse Tranchées #Albert    B     (11,4)    9.2786     658.74     26     26
+   53  Serpent des Marais #Blazi…  R     (11,3)    0.0165     899.64     27     26
+   54  Méduse Tranchées #Albert    B     (12,3)    9.2787     649.46     27     27
+   55  Serpent des Marais #Blazi…  R     (12,2)    0.0158     899.62     28     27
+   56  Méduse Tranchées #Albert    B      (4,9)    9.2790     640.18     28     28
+   57  Serpent des Marais #Blazi…  R     (13,2)    0.0240     899.60     29     28
+   58  Méduse Tranchées #Albert    B      (4,8)    9.2781     630.90     29     29
+   59  Serpent des Marais #Blazi…  R     (3,10)    0.0202     899.58     30     29
+   60  Méduse Tranchées #Albert    B      (5,9)    9.2783     621.62     30     30
+   61  Serpent des Marais #Blazi…  R      (4,7)    0.0250     899.55     31     30
+   62  Méduse Tranchées #Albert    B      (3,8)    9.2790     612.35     31     31
+   63  Serpent des Marais #Blazi…  R      (3,7)    0.0205     899.53     32     31
+   64  Méduse Tranchées #Albert    B      (5,7)    9.2783     603.07     32     32
+   65  Serpent des Marais #Blazi…  R      (5,6)    0.0247     899.51     33     32
+   66  Méduse Tranchées #Albert    B      (6,6)    9.2793     593.79     33     33
+   67  Serpent des Marais #Blazi…  R      (6,5)    0.0287     899.48     34     33
+   68  Méduse Tranchées #Albert    B      (7,5)    9.2790     584.51     34     34
+   69  Serpent des Marais #Blazi…  R      (7,4)    0.0254     899.45     35     34
+   70  Méduse Tranchées #Albert    B      (8,4)    9.2797     575.23     35     35
+   71  Serpent des Marais #Blazi…  R      (8,3)    0.0207     899.43     36     35
+   72  Méduse Tranchées #Albert    B      (9,3)    9.2790     565.95     36     36
+   73  Serpent des Marais #Blazi…  R      (9,2)    0.0249     899.41     37     36
+   74  Méduse Tranchées #Albert    B     (10,2)    9.2797     556.67     37     37
+   75  Serpent des Marais #Blazi…  R     (10,1)    0.0246     899.38     38     37
+   76  Méduse Tranchées #Albert    B     (11,1)    9.2792     547.39     38     38
+   77  Serpent des Marais #Blazi…  R     (11,0)    0.0257     899.36     39     38
+   78  Méduse Tranchées #Albert    B     (12,0)    9.2780     538.11     39     39
+
+======================================================================

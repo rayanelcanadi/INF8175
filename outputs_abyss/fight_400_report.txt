@@ -1,0 +1,62 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 37
+  winner                      : Crabe géant des Océans #Gotaga
+  player_R                    : Crabe géant des Océans #Gotaga
+  player_B                    : Serpent des Marais #BlazingFastv2
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 671.96
+  time_left_B                 : 899.76
+  time_used_R                 : 228.04
+  time_used_B                 : 0.24
+  avg_time_per_move_R         : 12.0022
+  avg_time_per_move_B         : 0.0132
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Océans #G…  R      (7,7)   12.0031     888.00      1      0
+    2  Serpent des Marais #Blazi…  B     (13,1)    0.0088     899.99      1      1
+    3  Crabe géant des Océans #G…  R      (5,8)   12.0028     875.99      2      1
+    4  Serpent des Marais #Blazi…  B     (13,2)    0.0076     899.98      2      2
+    5  Crabe géant des Océans #G…  R      (9,6)   12.0025     863.99      3      2
+    6  Serpent des Marais #Blazi…  B     (13,3)    0.0082     899.98      3      3
+    7  Crabe géant des Océans #G…  R      (8,8)   12.0016     851.99      4      3
+    8  Serpent des Marais #Blazi…  B     (13,4)    0.0092     899.97      4      4
+    9  Crabe géant des Océans #G…  R     (10,9)   12.0030     839.99      5      4
+   10  Serpent des Marais #Blazi…  B     (13,5)    0.0094     899.96      5      5
+   11  Crabe géant des Océans #G…  R     (12,8)   12.0031     827.98      6      5
+   12  Serpent des Marais #Blazi…  B     (13,6)    0.0102     899.95      6      6
+   13  Crabe géant des Océans #G…  R      (9,8)   12.0017     815.98      7      6
+   14  Serpent des Marais #Blazi…  B     (13,7)    0.0104     899.94      7      7
+   15  Crabe géant des Océans #G…  R     (13,8)   12.0022     803.98      8      7
+   16  Serpent des Marais #Blazi…  B     (11,8)    0.0291     899.91      8      8
+   17  Crabe géant des Océans #G…  R     (11,9)   12.0022     791.98      9      8
+   18  Serpent des Marais #Blazi…  B      (9,9)    0.0112     899.90      9      9
+   19  Crabe géant des Océans #G…  R     (10,8)   12.0012     779.98     10      9
+   20  Serpent des Marais #Blazi…  B      (7,8)    0.0125     899.88     10     10
+   21  Crabe géant des Océans #G…  R      (8,7)   12.0026     767.97     11     10
+   22  Serpent des Marais #Blazi…  B      (6,7)    0.0135     899.87     11     11
+   23  Crabe géant des Océans #G…  R      (6,8)   12.0020     755.97     12     11
+   24  Serpent des Marais #Blazi…  B      (4,8)    0.0134     899.86     12     12
+   25  Crabe géant des Océans #G…  R      (5,7)   12.0029     743.97     13     12
+   26  Serpent des Marais #Blazi…  B      (4,9)    0.0145     899.84     13     13
+   27  Crabe géant des Océans #G…  R      (4,7)   12.0027     731.97     14     13
+   28  Serpent des Marais #Blazi…  B      (3,7)    0.0149     899.83     14     14
+   29  Crabe géant des Océans #G…  R      (3,8)   12.0021     719.96     15     14
+   30  Serpent des Marais #Blazi…  B      (2,8)    0.0155     899.81     15     15
+   31  Crabe géant des Océans #G…  R      (3,9)   12.0010     707.96     16     15
+   32  Serpent des Marais #Blazi…  B      (2,9)    0.0164     899.80     16     16
+   33  Crabe géant des Océans #G…  R     (2,10)   12.0017     695.96     17     16
+   34  Serpent des Marais #Blazi…  B     (1,10)    0.0174     899.78     17     17
+   35  Crabe géant des Océans #G…  R     (1,11)   12.0021     683.96     18     17
+   36  Serpent des Marais #Blazi…  B     (0,11)    0.0150     899.76     18     18
+   37  Crabe géant des Océans #G…  R     (0,12)   12.0008     671.96     19     18
+
+======================================================================

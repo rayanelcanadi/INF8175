@@ -1,0 +1,70 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 45
+  winner                      : Serpent des Marais #Blazingfastv9
+  player_R                    : Serpent des Marais #Blazingfastv9
+  player_B                    : Corail-lab #Atoll
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 899.63
+  time_left_B                 : 757.35
+  time_used_R                 : 0.37
+  time_used_B                 : 142.65
+  avg_time_per_move_R         : 0.016
+  avg_time_per_move_B         : 6.484
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R      (7,7)    0.0006     900.00      1      0
+    2  Corail-lab #Atoll           B      (1,1)    2.6612     897.34      1      1
+    3  Serpent des Marais #Blazi…  R     (0,13)    0.0053     899.99      2      1
+    4  Corail-lab #Atoll           B      (4,2)    6.6579     890.68      2      2
+    5  Serpent des Marais #Blazi…  R     (1,13)    0.0068     899.99      3      2
+    6  Corail-lab #Atoll           B     (3,11)    3.5325     887.15      3      3
+    7  Serpent des Marais #Blazi…  R     (2,13)    0.0084     899.98      4      3
+    8  Corail-lab #Atoll           B     (4,13)    5.0903     882.06      4      4
+    9  Serpent des Marais #Blazi…  R     (3,13)    0.0095     899.97      5      4
+   10  Corail-lab #Atoll           B     (4,12)    6.3416     875.72      5      5
+   11  Serpent des Marais #Blazi…  R     (3,12)    0.0111     899.96      6      5
+   12  Corail-lab #Atoll           B     (4,11)    7.2681     868.45      6      6
+   13  Serpent des Marais #Blazi…  R     (3,10)    0.0321     899.93      7      6
+   14  Corail-lab #Atoll           B     (2,11)    6.5845     861.86      7      7
+   15  Serpent des Marais #Blazi…  R     (2,10)    0.0129     899.91      8      7
+   16  Corail-lab #Atoll           B      (5,6)    6.3947     855.47      8      8
+   17  Serpent des Marais #Blazi…  R     (4,10)    0.0133     899.90      9      8
+   18  Corail-lab #Atoll           B      (2,6)   11.3625     844.11      9      9
+   19  Serpent des Marais #Blazi…  R     (1,11)    0.0145     899.89     10      9
+   20  Corail-lab #Atoll           B     (11,1)    9.8752     834.23     10     10
+   21  Serpent des Marais #Blazi…  R     (5,10)    0.0151     899.87     11     10
+   22  Corail-lab #Atoll           B     (6,10)    7.0947     827.14     11     11
+   23  Serpent des Marais #Blazi…  R     (5,11)    0.0158     899.85     12     11
+   24  Corail-lab #Atoll           B     (6,11)    4.6991     822.44     12     12
+   25  Serpent des Marais #Blazi…  R     (5,12)    0.0170     899.84     13     12
+   26  Corail-lab #Atoll           B     (6,12)    3.8779     818.56     13     13
+   27  Serpent des Marais #Blazi…  R     (5,13)    0.0174     899.82     14     13
+   28  Corail-lab #Atoll           B     (6,13)    7.8945     810.67     14     14
+   29  Serpent des Marais #Blazi…  R      (6,9)    0.0179     899.80     15     14
+   30  Corail-lab #Atoll           B      (7,9)    6.4676     804.20     15     15
+   31  Serpent des Marais #Blazi…  R      (7,8)    0.0190     899.78     16     15
+   32  Corail-lab #Atoll           B      (8,8)    6.7163     797.48     16     16
+   33  Serpent des Marais #Blazi…  R      (8,7)    0.0194     899.76     17     16
+   34  Corail-lab #Atoll           B      (9,7)    4.7376     792.74     17     17
+   35  Serpent des Marais #Blazi…  R      (9,6)    0.0201     899.74     18     17
+   36  Corail-lab #Atoll           B     (10,6)    6.2214     786.52     18     18
+   37  Serpent des Marais #Blazi…  R     (10,5)    0.0219     899.72     19     18
+   38  Corail-lab #Atoll           B     (11,5)    7.0894     779.43     19     19
+   39  Serpent des Marais #Blazi…  R     (11,4)    0.0216     899.70     20     19
+   40  Corail-lab #Atoll           B     (12,4)    8.0662     771.37     20     20
+   41  Serpent des Marais #Blazi…  R     (12,3)    0.0219     899.68     21     20
+   42  Corail-lab #Atoll           B      (6,0)    9.9756     761.39     21     21
+   43  Serpent des Marais #Blazi…  R     (13,3)    0.0238     899.65     22     21
+   44  Corail-lab #Atoll           B      (5,1)    4.0383     757.35     22     22
+   45  Serpent des Marais #Blazi…  R     (1,12)    0.0232     899.63     23     22
+
+======================================================================

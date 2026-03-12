@@ -1,0 +1,72 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 47
+  winner                      : Crabe géant des Caraïbes #ABP_W_MCTS_06
+  player_R                    : Crabe géant des Caraïbes #ABP_W_MCTS_06
+  player_B                    : Crabe géant des Océans #Gotaga
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 756.38
+  time_left_B                 : 623.94
+  time_used_R                 : 143.62
+  time_used_B                 : 276.06
+  avg_time_per_move_R         : 5.9844
+  avg_time_per_move_B         : 12.0027
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0003     900.00      1      0
+    2  Crabe géant des Océans #G…  B      (6,7)   12.0038     888.00      1      1
+    3  Crabe géant des Caraïbes …  R      (6,8)   10.1397     889.86      2      1
+    4  Crabe géant des Océans #G…  B      (5,8)   12.0034     875.99      2      2
+    5  Crabe géant des Caraïbes …  R      (5,9)    4.5116     885.35      3      2
+    6  Crabe géant des Océans #G…  B      (4,9)   12.0010     863.99      3      3
+    7  Crabe géant des Caraïbes …  R     (4,10)   10.0220     875.33      4      3
+    8  Crabe géant des Océans #G…  B     (3,10)   12.0029     851.99      4      4
+    9  Crabe géant des Caraïbes …  R     (3,11)   10.0930     865.23      5      4
+   10  Crabe géant des Océans #G…  B     (2,11)   12.0019     839.99      5      5
+   11  Crabe géant des Caraïbes …  R     (2,12)    7.2321     858.00      6      5
+   12  Crabe géant des Océans #G…  B     (1,12)   12.0011     827.99      6      6
+   13  Crabe géant des Caraïbes …  R     (1,13)   10.1738     847.83      7      6
+   14  Crabe géant des Océans #G…  B     (0,13)   12.0012     815.98      7      7
+   15  Crabe géant des Caraïbes …  R      (6,6)   14.0881     833.74      8      7
+   16  Crabe géant des Océans #G…  B      (7,6)   12.0029     803.98      8      8
+   17  Crabe géant des Caraïbes …  R      (7,5)   14.0226     819.72      9      8
+   18  Crabe géant des Océans #G…  B      (5,7)   12.0029     791.98      9      9
+   19  Crabe géant des Caraïbes …  R      (8,5)    4.8725     814.84     10      9
+   20  Crabe géant des Océans #G…  B      (9,5)   12.0026     779.98     10     10
+   21  Crabe géant des Caraïbes …  R      (8,6)    0.5332     814.31     11     10
+   22  Crabe géant des Océans #G…  B      (5,6)   12.0018     767.97     11     11
+   23  Crabe géant des Caraïbes …  R      (6,4)   14.0092     800.30     12     11
+   24  Crabe géant des Océans #G…  B      (5,5)   12.0039     755.97     12     12
+   25  Crabe géant des Caraïbes …  R      (5,4)    0.8012     799.50     13     12
+   26  Crabe géant des Océans #G…  B      (7,4)   12.0037     743.97     13     13
+   27  Crabe géant des Caraïbes …  R      (6,5)    0.5855     798.92     14     13
+   28  Crabe géant des Océans #G…  B      (4,5)   12.0031     731.96     14     14
+   29  Crabe géant des Caraïbes …  R      (4,4)    0.9759     797.94     15     14
+   30  Crabe géant des Océans #G…  B      (3,5)   12.0039     719.96     15     15
+   31  Crabe géant des Caraïbes …  R      (3,4)    1.3559     796.58     16     15
+   32  Crabe géant des Océans #G…  B      (2,5)   12.0040     707.96     16     16
+   33  Crabe géant des Caraïbes …  R      (2,4)    1.1710     795.41     17     16
+   34  Crabe géant des Océans #G…  B      (1,5)   12.0030     695.95     17     17
+   35  Crabe géant des Caraïbes …  R      (1,4)    0.8867     794.53     18     17
+   36  Crabe géant des Océans #G…  B      (8,8)   12.0037     683.95     18     18
+   37  Crabe géant des Caraïbes …  R      (0,4)    8.0306     786.50     19     18
+   38  Crabe géant des Océans #G…  B      (9,6)   12.0044     671.94     19     19
+   39  Crabe géant des Caraïbes …  R      (9,4)    6.9494     779.55     20     19
+   40  Crabe géant des Océans #G…  B     (7,10)   12.0020     659.94     20     20
+   41  Crabe géant des Caraïbes …  R     (10,4)    8.1184     771.43     21     20
+   42  Crabe géant des Océans #G…  B     (11,4)   12.0011     647.94     21     21
+   43  Crabe géant des Caraïbes …  R     (11,3)    8.0458     763.38     22     21
+   44  Crabe géant des Océans #G…  B     (12,3)   12.0020     635.94     22     22
+   45  Crabe géant des Caraïbes …  R     (12,2)    7.0057     756.38     23     22
+   46  Crabe géant des Océans #G…  B      (7,8)   12.0026     623.94     23     23
+   47  Crabe géant des Caraïbes …  R     (13,1)    0.0006     756.38     24     23
+
+======================================================================

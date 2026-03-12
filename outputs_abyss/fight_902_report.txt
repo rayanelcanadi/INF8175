@@ -1,0 +1,53 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 28
+  winner                      : Serpent des Marais #BlazingFastv8
+  player_R                    : Cachalot de l'Atlantide #SmarterAgentV2
+  player_B                    : Serpent des Marais #BlazingFastv8
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 731.92
+  time_left_B                 : 720.11
+  time_used_R                 : 168.08
+  time_used_B                 : 179.89
+  avg_time_per_move_R         : 12.0055
+  avg_time_per_move_B         : 12.8496
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Cachalot de l'Atlantide #…  R      (7,7)    0.0002     900.00      1      0
+    2  Serpent des Marais #Blazi…  B      (6,7)    4.2649     895.74      1      1
+    3  Cachalot de l'Atlantide #…  R      (7,6)    0.0001     900.00      2      1
+    4  Serpent des Marais #Blazi…  B      (6,6)   19.7527     875.98      2      2
+    5  Cachalot de l'Atlantide #…  R      (4,7)    0.0001     900.00      3      2
+    6  Serpent des Marais #Blazi…  B      (5,8)   19.0944     856.89      3      3
+    7  Cachalot de l'Atlantide #…  R      (2,9)   17.7349     882.26      4      3
+    8  Serpent des Marais #Blazi…  B      (6,5)   18.4542     838.43      4      4
+    9  Cachalot de l'Atlantide #…  R      (0,9)   17.3730     864.89      5      4
+   10  Serpent des Marais #Blazi…  B      (5,9)   17.6325     820.80      5      5
+   11  Cachalot de l'Atlantide #…  R      (6,4)   17.0088     847.88      6      5
+   12  Serpent des Marais #Blazi…  B      (7,4)   16.3366     804.46      6      6
+   13  Cachalot de l'Atlantide #…  R      (7,3)   16.6686     831.21      7      6
+   14  Serpent des Marais #Blazi…  B      (8,3)   12.2098     792.25      7      7
+   15  Cachalot de l'Atlantide #…  R      (8,2)   16.3482     814.87      8      7
+   16  Serpent des Marais #Blazi…  B      (9,2)   12.9256     779.33      8      8
+   17  Cachalot de l'Atlantide #…  R      (9,1)   16.0172     798.85      9      8
+   18  Serpent des Marais #Blazi…  B     (10,1)   12.8536     766.48      9      9
+   19  Cachalot de l'Atlantide #…  R      (1,9)   15.6873     783.16     10      9
+   20  Serpent des Marais #Blazi…  B     (11,0)   13.5981     752.88     10     10
+   21  Cachalot de l'Atlantide #…  R     (2,10)   15.3798     767.78     11     10
+   22  Serpent des Marais #Blazi…  B     (5,10)   12.4857     740.39     11     11
+   23  Cachalot de l'Atlantide #…  R     (2,11)   15.0835     752.70     12     11
+   24  Serpent des Marais #Blazi…  B     (4,11)   17.9018     722.49     12     12
+   25  Cachalot de l'Atlantide #…  R     (2,12)   14.7786     737.92     13     12
+   26  Serpent des Marais #Blazi…  B     (4,12)    2.3641     720.13     13     13
+   27  Cachalot de l'Atlantide #…  R      (0,7)    5.9972     731.92     14     13
+   28  Serpent des Marais #Blazi…  B     (3,13)    0.0206     720.11     14     14
+
+======================================================================

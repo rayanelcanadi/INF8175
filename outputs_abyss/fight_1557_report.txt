@@ -1,0 +1,61 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 36
+  winner                      : Crabe géant des Caraïbes #ABP_W_MCTS_09
+  player_R                    : Serpent des Abysses #agent1
+  player_B                    : Crabe géant des Caraïbes #ABP_W_MCTS_09
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 722.69
+  time_left_B                 : 268.42
+  time_used_R                 : 177.31
+  time_used_B                 : 631.58
+  avg_time_per_move_R         : 9.8504
+  avg_time_per_move_B         : 35.0879
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Abysses #agen…  R      (7,7)    0.0080     899.99      1      0
+    2  Crabe géant des Caraïbes …  B      (7,6)    0.0004     900.00      1      1
+    3  Serpent des Abysses #agen…  R      (6,8)   34.3615     865.63      2      1
+    4  Crabe géant des Caraïbes …  B     (12,8)   41.0066     858.99      2      2
+    5  Serpent des Abysses #agen…  R      (8,8)   22.4184     843.21      3      2
+    6  Crabe géant des Caraïbes …  B      (5,9)   40.9137     818.08      3      3
+    7  Serpent des Abysses #agen…  R      (7,9)   21.4181     821.79      4      3
+    8  Crabe géant des Caraïbes …  B      (5,8)   40.9124     777.17      4      4
+    9  Serpent des Abysses #agen…  R      (9,7)   18.0056     803.79      5      4
+   10  Crabe géant des Caraïbes …  B     (6,10)   41.0112     736.16      5      5
+   11  Serpent des Abysses #agen…  R     (13,0)   18.0046     785.78      6      5
+   12  Crabe géant des Caraïbes …  B      (5,7)   40.9292     695.23      6      6
+   13  Serpent des Abysses #agen…  R      (0,0)   18.0010     767.78      7      6
+   14  Crabe géant des Caraïbes …  B      (7,2)   41.0116     654.21      7      7
+   15  Serpent des Abysses #agen…  R     (12,0)   18.0056     749.78      8      7
+   16  Crabe géant des Caraïbes …  B      (4,5)   40.9607     613.25      8      8
+   17  Serpent des Abysses #agen…  R      (1,0)    2.6243     747.15      9      8
+   18  Crabe géant des Caraïbes …  B      (6,5)   40.9481     572.31      9      9
+   19  Serpent des Abysses #agen…  R      (7,0)    2.4649     744.69     10      9
+   20  Crabe géant des Caraïbes …  B      (9,0)   40.9883     531.32     10     10
+   21  Serpent des Abysses #agen…  R      (6,1)    2.6730     742.02     11     10
+   22  Crabe géant des Caraïbes …  B      (8,1)   40.8861     490.43     11     11
+   23  Serpent des Abysses #agen…  R      (8,2)    2.6950     739.32     12     11
+   24  Crabe géant des Caraïbes …  B      (7,3)   41.0008     449.43     12     12
+   25  Serpent des Abysses #agen…  R      (0,4)    2.7131     736.61     13     12
+   26  Crabe géant des Caraïbes …  B     (5,12)   41.0275     408.40     13     13
+   27  Serpent des Abysses #agen…  R      (1,4)    2.7360     733.87     14     13
+   28  Crabe géant des Caraïbes …  B     (5,10)   40.9988     367.40     14     14
+   29  Serpent des Abysses #agen…  R      (7,4)    2.7617     731.11     15     14
+   30  Crabe géant des Caraïbes …  B      (6,4)   16.6462     350.76     15     15
+   31  Serpent des Abysses #agen…  R     (11,1)    2.7831     728.33     16     15
+   32  Crabe géant des Caraïbes …  B     (4,13)   43.9590     306.80     16     16
+   33  Serpent des Abysses #agen…  R     (10,2)    2.8010     725.53     17     16
+   34  Crabe géant des Caraïbes …  B      (6,6)   38.3805     268.42     17     17
+   35  Serpent des Abysses #agen…  R     (13,4)    2.8316     722.69     18     17
+   36  Crabe géant des Caraïbes …  B     (5,11)    0.0002     268.42     18     18
+
+======================================================================

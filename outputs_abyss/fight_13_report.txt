@@ -1,0 +1,81 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 56
+  winner                      : Serpent des Marais #BlazingFast
+  player_R                    : Requin Tranchées #DesirableShark_v1_0_0
+  player_B                    : Serpent des Marais #BlazingFast
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 570.62
+  time_left_B                 : 899.39
+  time_used_R                 : 329.38
+  time_used_B                 : 0.61
+  avg_time_per_move_R         : 11.7636
+  avg_time_per_move_B         : 0.0217
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Requin Tranchées #Desirab…  R      (7,7)    0.0000     900.00      1      0
+    2  Serpent des Marais #Blazi…  B     (13,1)    0.0091     899.99      1      1
+    3  Requin Tranchées #Desirab…  R     (10,6)   14.9277     885.07      2      1
+    4  Serpent des Marais #Blazi…  B     (13,3)    0.0070     899.98      2      2
+    5  Requin Tranchées #Desirab…  R      (1,7)   10.1423     874.93      3      2
+    6  Serpent des Marais #Blazi…  B     (13,4)    0.0078     899.98      3      3
+    7  Requin Tranchées #Desirab…  R     (13,5)   12.8888     862.04      4      3
+    8  Serpent des Marais #Blazi…  B     (12,5)    0.0078     899.97      4      4
+    9  Requin Tranchées #Desirab…  R     (13,2)   12.9941     849.05      5      4
+   10  Serpent des Marais #Blazi…  B     (12,6)    0.0084     899.96      5      5
+   11  Requin Tranchées #Desirab…  R     (11,3)   10.0083     839.04      6      5
+   12  Serpent des Marais #Blazi…  B     (12,2)    0.0096     899.95      6      6
+   13  Requin Tranchées #Desirab…  R     (12,3)   10.4082     828.63      7      6
+   14  Serpent des Marais #Blazi…  B     (10,4)    0.0096     899.94      7      7
+   15  Requin Tranchées #Desirab…  R     (10,3)    9.9802     818.65      8      7
+   16  Serpent des Marais #Blazi…  B      (9,3)    0.0088     899.93      8      8
+   17  Requin Tranchées #Desirab…  R      (9,4)   10.5607     808.09      9      8
+   18  Serpent des Marais #Blazi…  B      (8,4)    0.0272     899.90      9      9
+   19  Requin Tranchées #Desirab…  R      (5,5)   14.4590     793.63     10      9
+   20  Serpent des Marais #Blazi…  B      (8,5)    0.0091     899.90     10     10
+   21  Requin Tranchées #Desirab…  R      (8,6)   10.1134     783.52     11     10
+   22  Serpent des Marais #Blazi…  B      (9,5)    0.0124     899.88     11     11
+   23  Requin Tranchées #Desirab…  R      (9,2)   12.8925     770.62     12     11
+   24  Serpent des Marais #Blazi…  B     (10,2)    0.0131     899.87     12     12
+   25  Requin Tranchées #Desirab…  R     (10,5)   10.3791     760.25     13     12
+   26  Serpent des Marais #Blazi…  B     (11,4)    0.0141     899.86     13     13
+   27  Requin Tranchées #Desirab…  R     (11,5)   14.1913     746.05     14     13
+   28  Serpent des Marais #Blazi…  B     (12,4)    0.0150     899.84     14     14
+   29  Requin Tranchées #Desirab…  R      (2,7)   14.3682     731.69     15     14
+   30  Serpent des Marais #Blazi…  B     (11,2)    0.0161     899.82     15     15
+   31  Requin Tranchées #Desirab…  R      (0,8)   15.2964     716.39     16     15
+   32  Serpent des Marais #Blazi…  B     (13,0)    0.0164     899.81     16     16
+   33  Requin Tranchées #Desirab…  R      (6,7)   13.9631     702.43     17     16
+   34  Serpent des Marais #Blazi…  B     (13,6)    0.0278     899.78     17     17
+   35  Requin Tranchées #Desirab…  R     (10,7)   11.7735     690.65     18     17
+   36  Serpent des Marais #Blazi…  B     (13,7)    0.0288     899.75     18     18
+   37  Requin Tranchées #Desirab…  R     (13,8)   12.0660     678.59     19     18
+   38  Serpent des Marais #Blazi…  B     (12,8)    0.0304     899.72     19     19
+   39  Requin Tranchées #Desirab…  R     (12,9)   13.7926     664.79     20     19
+   40  Serpent des Marais #Blazi…  B     (11,9)    0.0315     899.69     20     20
+   41  Requin Tranchées #Desirab…  R    (11,10)   11.0898     653.70     21     20
+   42  Serpent des Marais #Blazi…  B    (10,10)    0.0324     899.66     21     21
+   43  Requin Tranchées #Desirab…  R      (4,7)   10.0286     643.68     22     21
+   44  Serpent des Marais #Blazi…  B    (10,11)    0.0344     899.62     22     22
+   45  Requin Tranchées #Desirab…  R      (9,8)   10.1752     633.50     23     22
+   46  Serpent des Marais #Blazi…  B    (11,11)    0.0350     899.59     23     23
+   47  Requin Tranchées #Desirab…  R      (9,9)   12.9235     620.58     24     23
+   48  Serpent des Marais #Blazi…  B    (12,10)    0.0369     899.55     24     24
+   49  Requin Tranchées #Desirab…  R    (13,12)   13.1498     607.43     25     24
+   50  Serpent des Marais #Blazi…  B    (12,12)    0.0389     899.51     25     25
+   51  Requin Tranchées #Desirab…  R      (3,7)   10.9532     596.47     26     25
+   52  Serpent des Marais #Blazi…  B    (13,10)    0.0389     899.47     26     26
+   53  Requin Tranchées #Desirab…  R     (9,10)   10.9765     585.50     27     26
+   54  Serpent des Marais #Blazi…  B    (13,11)    0.0403     899.43     27     27
+   55  Requin Tranchées #Desirab…  R    (12,13)   14.8793     570.62     28     27
+   56  Serpent des Marais #Blazi…  B    (11,13)    0.0419     899.39     28     28
+
+======================================================================

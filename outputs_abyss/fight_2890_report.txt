@@ -1,0 +1,60 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 35
+  winner                      : Sardine des Océans #MagnusCarlsHex_it303_v2
+  player_R                    : Sardine des Océans #MagnusCarlsHex_it303_v2
+  player_B                    : Crabe géant des Caraïbes #RANKER_05
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 857.96
+  time_left_B                 : 145.04
+  time_used_R                 : 42.04
+  time_used_B                 : 754.96
+  avg_time_per_move_R         : 2.3357
+  avg_time_per_move_B         : 44.4094
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Sardine des Océans #Magnu…  R     (11,2)    2.2785     897.72      1      0
+    2  Crabe géant des Caraïbes …  B      (7,7)    0.0003     900.00      1      1
+    3  Sardine des Océans #Magnu…  R      (9,3)    4.0012     893.72      2      1
+    4  Crabe géant des Caraïbes …  B     (10,2)   65.1385     834.86      2      2
+    5  Sardine des Océans #Magnu…  R     (10,3)    2.1572     891.56      3      2
+    6  Crabe géant des Caraïbes …  B      (8,3)   65.2245     769.64      3      3
+    7  Sardine des Océans #Magnu…  R      (8,4)    4.0031     887.56      4      3
+    8  Crabe géant des Caraïbes …  B      (6,5)   65.1801     704.46      4      4
+    9  Sardine des Océans #Magnu…  R      (6,6)    2.1872     885.37      5      4
+   10  Crabe géant des Caraïbes …  B      (7,5)    5.5017     698.95      5      5
+   11  Sardine des Océans #Magnu…  R      (7,6)    2.1237     883.25      6      5
+   12  Crabe géant des Caraïbes …  B      (8,5)   11.8531     687.10      6      6
+   13  Sardine des Océans #Magnu…  R      (8,6)    2.1770     881.07      7      6
+   14  Crabe géant des Caraïbes …  B      (5,6)   65.1782     621.92      7      7
+   15  Sardine des Océans #Magnu…  R      (5,7)    2.1941     878.88      8      7
+   16  Crabe géant des Caraïbes …  B      (4,7)   65.0656     556.86      8      8
+   17  Sardine des Océans #Magnu…  R      (4,8)    2.1069     876.77      9      8
+   18  Crabe géant des Caraïbes …  B      (9,5)   65.0767     491.78      9      9
+   19  Sardine des Océans #Magnu…  R      (9,6)    2.1602     874.61     10      9
+   20  Crabe géant des Caraïbes …  B      (3,8)   65.1127     426.67     10     10
+   21  Sardine des Océans #Magnu…  R      (3,9)    2.1036     872.51     11     10
+   22  Crabe géant des Caraïbes …  B      (2,9)   65.0569     361.61     11     11
+   23  Sardine des Océans #Magnu…  R     (2,10)    2.0592     870.45     12     11
+   24  Crabe géant des Caraïbes …  B     (1,10)   60.4062     301.21     12     12
+   25  Sardine des Océans #Magnu…  R     (1,11)    2.0403     868.41     13     12
+   26  Crabe géant des Caraïbes …  B     (10,5)   50.2721     250.93     13     13
+   27  Sardine des Océans #Magnu…  R     (10,6)    2.0642     866.34     14     13
+   28  Crabe géant des Caraïbes …  B     (0,11)   41.8280     209.11     14     14
+   29  Sardine des Océans #Magnu…  R     (0,12)    2.1028     864.24     15     14
+   30  Crabe géant des Caraïbes …  B     (11,6)   34.8970     174.21     15     15
+   31  Sardine des Océans #Magnu…  R     (11,5)    2.0558     862.19     16     15
+   32  Crabe géant des Caraïbes …  B     (12,5)   29.1669     145.04     16     16
+   33  Sardine des Océans #Magnu…  R     (12,4)    2.1186     860.07     17     16
+   34  Crabe géant des Caraïbes …  B     (13,3)    0.0010     145.04     17     17
+   35  Sardine des Océans #Magnu…  R     (13,4)    2.1090     857.96     18     17
+
+======================================================================

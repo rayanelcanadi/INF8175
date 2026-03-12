@@ -1,0 +1,57 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 32
+  winner                      : Raie Manta de l'Atlantide #AtlasV6
+  player_R                    : Serpent des Marais #BlazingFastv7
+  player_B                    : Raie Manta de l'Atlantide #AtlasV6
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 706.97
+  time_left_B                 : 848.56
+  time_used_R                 : 193.03
+  time_used_B                 : 51.44
+  avg_time_per_move_R         : 12.0646
+  avg_time_per_move_B         : 3.2152
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R      (7,7)    0.0051     899.99      1      0
+    2  Raie Manta de l'Atlantide…  B      (6,6)    0.9506     899.05      1      1
+    3  Serpent des Marais #Blazi…  R      (6,7)   14.0825     885.91      2      1
+    4  Raie Manta de l'Atlantide…  B      (5,7)    1.6274     897.42      2      2
+    5  Serpent des Marais #Blazi…  R      (5,8)   13.7907     872.12      3      2
+    6  Raie Manta de l'Atlantide…  B      (4,8)    2.1105     895.31      3      3
+    7  Serpent des Marais #Blazi…  R      (4,9)   13.8289     858.29      4      3
+    8  Raie Manta de l'Atlantide…  B      (3,9)    2.5550     892.76      4      4
+    9  Serpent des Marais #Blazi…  R     (3,10)   13.6856     844.61      5      4
+   10  Raie Manta de l'Atlantide…  B     (2,10)    2.9902     889.77      5      5
+   11  Serpent des Marais #Blazi…  R     (2,11)   13.6845     830.92      6      5
+   12  Raie Manta de l'Atlantide…  B     (1,11)    3.4403     886.33      6      6
+   13  Serpent des Marais #Blazi…  R      (8,7)   20.1368     810.79      7      6
+   14  Raie Manta de l'Atlantide…  B     (1,12)    3.4822     882.84      7      7
+   15  Serpent des Marais #Blazi…  R      (9,7)   13.2727     797.51      8      7
+   16  Raie Manta de l'Atlantide…  B     (1,13)    3.6845     879.16      8      8
+   17  Serpent des Marais #Blazi…  R      (7,6)   19.8536     777.66      9      8
+   18  Raie Manta de l'Atlantide…  B      (7,5)    3.7752     875.38      9      9
+   19  Serpent des Marais #Blazi…  R      (7,4)   13.0554     764.60     10      9
+   20  Raie Manta de l'Atlantide…  B      (8,4)    4.3421     871.04     10     10
+   21  Serpent des Marais #Blazi…  R      (5,6)   15.9011     748.70     11     10
+   22  Raie Manta de l'Atlantide…  B      (8,3)    4.3804     866.66     11     11
+   23  Serpent des Marais #Blazi…  R      (6,5)   10.4593     738.24     12     11
+   24  Raie Manta de l'Atlantide…  B      (7,3)    3.8645     862.80     12     12
+   25  Serpent des Marais #Blazi…  R      (8,6)   15.5419     722.70     13     12
+   26  Raie Manta de l'Atlantide…  B      (7,2)    3.9358     858.86     13     13
+   27  Serpent des Marais #Blazi…  R      (8,0)   15.4909     707.21     14     13
+   28  Raie Manta de l'Atlantide…  B      (9,0)    3.5569     855.30     14     14
+   29  Serpent des Marais #Blazi…  R      (8,1)    0.2344     706.98     15     14
+   30  Raie Manta de l'Atlantide…  B      (9,1)    3.4898     851.81     15     15
+   31  Serpent des Marais #Blazi…  R      (8,2)    0.0104     706.97     16     15
+   32  Raie Manta de l'Atlantide…  B      (9,2)    3.2577     848.56     16     16
+
+======================================================================

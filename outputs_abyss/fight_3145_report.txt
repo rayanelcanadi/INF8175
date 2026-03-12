@@ -1,0 +1,60 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 35
+  winner                      : Crabe géant des Caraïbes #RANKER_05
+  player_R                    : Crabe géant des Caraïbes #RANKER_05
+  player_B                    : Crabe géant des Océans #finalv11111118548
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 245.45
+  time_left_B                 : 771.88
+  time_used_R                 : 654.55
+  time_used_B                 : 128.12
+  avg_time_per_move_R         : 36.364
+  avg_time_per_move_B         : 7.5363
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0003     900.00      1      0
+    2  Crabe géant des Océans #f…  B     (11,2)    8.0025     892.00      1      1
+    3  Crabe géant des Caraïbes …  R      (9,6)   65.1137     834.89      2      1
+    4  Crabe géant des Océans #f…  B     (8,11)    8.0020     884.00      2      2
+    5  Crabe géant des Caraïbes …  R     (11,5)   65.0184     769.87      3      2
+    6  Crabe géant des Océans #f…  B     (13,4)    8.0017     875.99      3      3
+    7  Crabe géant des Caraïbes …  R     (12,6)   65.2044     704.66      4      3
+    8  Crabe géant des Océans #f…  B     (10,5)    8.0017     867.99      4      4
+    9  Crabe géant des Caraïbes …  R     (10,6)    5.2043     699.46      5      4
+   10  Crabe géant des Océans #f…  B     (11,6)    8.0017     859.99      5      5
+   11  Crabe géant des Caraïbes …  R     (12,5)   20.2887     679.17      6      5
+   12  Crabe géant des Océans #f…  B      (8,7)    8.0016     851.99      6      6
+   13  Crabe géant des Caraïbes …  R      (8,6)    3.0288     676.14      7      6
+   14  Crabe géant des Océans #f…  B     (13,6)    8.0019     843.99      7      7
+   15  Crabe géant des Caraïbes …  R     (13,5)   17.2821     658.86      8      7
+   16  Crabe géant des Océans #f…  B     (2,11)    8.0016     835.99      8      8
+   17  Crabe géant des Caraïbes …  R      (5,8)   65.0045     593.85      9      8
+   18  Crabe géant des Océans #f…  B      (3,9)    8.0019     827.98      9      9
+   19  Crabe géant des Caraïbes …  R     (2,10)   65.0800     528.77     10      9
+   20  Crabe géant des Océans #f…  B     (3,10)    8.0069     819.98     10     10
+   21  Crabe géant des Caraïbes …  R      (4,7)   65.1074     463.67     11     10
+   22  Crabe géant des Océans #f…  B      (2,8)    0.0095     819.97     11     11
+   23  Crabe géant des Caraïbes …  R      (3,6)   65.1422     398.53     12     11
+   24  Crabe géant des Océans #f…  B      (4,8)    8.0107     811.96     12     12
+   25  Crabe géant des Caraïbes …  R      (5,7)    5.6240     392.90     13     12
+   26  Crabe géant des Océans #f…  B      (4,2)    8.0066     803.95     13     13
+   27  Crabe géant des Caraïbes …  R      (2,6)   65.1756     327.73     14     13
+   28  Crabe géant des Océans #f…  B      (1,7)    8.0014     795.95     14     14
+   29  Crabe géant des Caraïbes …  R      (1,6)   29.5040     298.22     15     14
+   30  Crabe géant des Océans #f…  B      (3,7)    8.0014     787.95     15     15
+   31  Crabe géant des Caraïbes …  R      (4,6)    3.6360     294.59     16     15
+   32  Crabe géant des Océans #f…  B      (6,7)    8.0628     779.88     16     16
+   33  Crabe géant des Caraïbes …  R      (6,8)   49.1370     245.45     17     16
+   34  Crabe géant des Océans #f…  B      (0,6)    8.0011     771.88     17     17
+   35  Crabe géant des Caraïbes …  R      (0,7)    0.0001     245.45     18     17
+
+======================================================================

@@ -1,0 +1,73 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 48
+  winner                      : Dauphin de l'Atlantide #decentBot_V2_C024
+  player_R                    : Crabe géant des Caraïbes #ABP_W_MCTS_06
+  player_B                    : Dauphin de l'Atlantide #decentBot_V2_C024
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 722.19
+  time_left_B                 : 476.64
+  time_used_R                 : 177.81
+  time_used_B                 : 423.36
+  avg_time_per_move_R         : 7.4087
+  avg_time_per_move_B         : 17.6402
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0005     900.00      1      0
+    2  Dauphin de l'Atlantide #d…  B      (5,8)   28.1382     871.86      1      1
+    3  Crabe géant des Caraïbes …  R      (5,7)   10.1772     889.82      2      1
+    4  Dauphin de l'Atlantide #d…  B      (3,8)   28.1382     843.72      2      2
+    5  Crabe géant des Caraïbes …  R      (3,7)   10.0913     879.73      3      2
+    6  Dauphin de l'Atlantide #d…  B      (4,7)   28.1465     815.58      3      3
+    7  Crabe géant des Caraïbes …  R      (4,6)   10.1871     869.54      4      3
+    8  Dauphin de l'Atlantide #d…  B      (5,6)   28.1405     787.44      4      4
+    9  Crabe géant des Caraïbes …  R      (6,5)   10.0783     859.47      5      4
+   10  Dauphin de l'Atlantide #d…  B      (5,5)   28.1559     759.28      5      5
+   11  Crabe géant des Caraïbes …  R      (3,9)    6.7528     852.71      6      5
+   12  Dauphin de l'Atlantide #d…  B      (6,3)   28.1498     731.13      6      6
+   13  Crabe géant des Caraïbes …  R      (2,9)   10.0804     842.63      7      6
+   14  Dauphin de l'Atlantide #d…  B      (4,8)   28.1350     703.00      7      7
+   15  Crabe géant des Caraïbes …  R     (4,10)   14.0465     828.59      8      7
+   16  Dauphin de l'Atlantide #d…  B      (4,9)   28.1269     674.87      8      8
+   17  Crabe géant des Caraïbes …  R     (3,10)    0.6531     827.93      9      8
+   18  Dauphin de l'Atlantide #d…  B      (6,9)   28.1414     646.73      9      9
+   19  Crabe géant des Caraïbes …  R      (5,9)    0.4734     827.46     10      9
+   20  Dauphin de l'Atlantide #d…  B      (6,8)   28.1524     618.58     10     10
+   21  Crabe géant des Caraïbes …  R     (6,10)   14.1372     813.32     11     10
+   22  Dauphin de l'Atlantide #d…  B     (5,10)   28.1761     590.40     11     11
+   23  Crabe géant des Caraïbes …  R     (5,11)   14.1511     799.17     12     11
+   24  Dauphin de l'Atlantide #d…  B     (4,11)   28.1516     562.25     12     12
+   25  Crabe géant des Caraïbes …  R     (4,12)   14.0169     785.15     13     12
+   26  Dauphin de l'Atlantide #d…  B     (3,12)   28.1271     534.12     13     13
+   27  Crabe géant des Caraïbes …  R     (3,13)   14.0713     771.08     14     13
+   28  Dauphin de l'Atlantide #d…  B     (2,13)   28.1491     505.97     14     14
+   29  Crabe géant des Caraïbes …  R      (6,4)    8.0827     763.00     15     14
+   30  Dauphin de l'Atlantide #d…  B      (5,4)   28.1419     477.83     15     15
+   31  Crabe géant des Caraïbes …  R      (7,2)    8.0857     754.91     16     15
+   32  Dauphin de l'Atlantide #d…  B      (6,2)    1.1230     476.71     16     16
+   33  Crabe géant des Caraïbes …  R      (7,0)    8.0122     746.90     17     16
+   34  Dauphin de l'Atlantide #d…  B      (5,1)    0.0135     476.69     17     17
+   35  Crabe géant des Caraïbes …  R      (6,1)    8.0076     738.89     18     17
+   36  Dauphin de l'Atlantide #d…  B      (4,3)    0.0110     476.68     18     18
+   37  Crabe géant des Caraïbes …  R      (5,2)    0.6120     738.28     19     18
+   38  Dauphin de l'Atlantide #d…  B      (4,2)    0.0108     476.67     19     19
+   39  Crabe géant des Caraïbes …  R      (5,3)    8.0543     730.23     20     19
+   40  Dauphin de l'Atlantide #d…  B      (4,4)    0.0069     476.66     20     20
+   41  Crabe géant des Caraïbes …  R      (5,0)    0.0008     730.23     21     20
+   42  Dauphin de l'Atlantide #d…  B      (3,1)    0.0092     476.65     21     21
+   43  Crabe géant des Caraïbes …  R      (6,0)    0.0006     730.23     22     21
+   44  Dauphin de l'Atlantide #d…  B      (9,1)    0.0082     476.65     22     22
+   45  Crabe géant des Caraïbes …  R      (4,0)    8.0315     722.20     23     22
+   46  Dauphin de l'Atlantide #d…  B      (3,0)    0.0053     476.64     23     23
+   47  Crabe géant des Caraïbes …  R      (3,2)    0.0048     722.19     24     23
+   48  Dauphin de l'Atlantide #d…  B      (4,1)    0.0051     476.64     24     24
+
+======================================================================

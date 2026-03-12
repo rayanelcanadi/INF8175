@@ -1,0 +1,52 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 27
+  winner                      : Serpent des Marais #BlazingFastv2
+  player_R                    : Serpent des Marais #BlazingFastv2
+  player_B                    : Hippocampe des Marais #youpudding69
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 899.77
+  time_left_B                 : 810.05
+  time_used_R                 : 0.23
+  time_used_B                 : 89.95
+  avg_time_per_move_R         : 0.0164
+  avg_time_per_move_B         : 6.9192
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R     (0,13)    0.0083     899.99      1      0
+    2  Hippocampe des Marais #yo…  B     (1,12)    0.6965     899.30      1      1
+    3  Serpent des Marais #Blazi…  R     (1,13)    0.0080     899.98      2      1
+    4  Hippocampe des Marais #yo…  B     (5,11)    0.7010     898.60      2      2
+    5  Serpent des Marais #Blazi…  R     (3,13)    0.0093     899.97      3      2
+    6  Hippocampe des Marais #yo…  B      (7,1)    0.6585     897.94      3      3
+    7  Serpent des Marais #Blazi…  R     (4,13)    0.0097     899.96      4      3
+    8  Hippocampe des Marais #yo…  B      (7,6)    0.6244     897.32      4      4
+    9  Serpent des Marais #Blazi…  R     (5,13)    0.0103     899.95      5      4
+   10  Hippocampe des Marais #yo…  B      (6,7)    6.5483     890.77      5      5
+   11  Serpent des Marais #Blazi…  R     (2,13)    0.0114     899.94      6      5
+   12  Hippocampe des Marais #yo…  B      (7,3)    5.6625     885.11      6      6
+   13  Serpent des Marais #Blazi…  R     (6,13)    0.0210     899.92      7      6
+   14  Hippocampe des Marais #yo…  B     (7,11)    6.3843     878.72      7      7
+   15  Serpent des Marais #Blazi…  R     (7,13)    0.0319     899.89      8      7
+   16  Hippocampe des Marais #yo…  B      (7,7)    6.2406     872.48      8      8
+   17  Serpent des Marais #Blazi…  R     (8,13)    0.0166     899.87      9      8
+   18  Hippocampe des Marais #yo…  B      (7,5)    6.5101     865.97      9      9
+   19  Serpent des Marais #Blazi…  R     (9,13)    0.0184     899.85     10      9
+   20  Hippocampe des Marais #yo…  B    (10,11)    6.3351     859.64     10     10
+   21  Serpent des Marais #Blazi…  R    (10,13)    0.0199     899.84     11     10
+   22  Hippocampe des Marais #yo…  B      (7,8)    6.4676     853.17     11     11
+   23  Serpent des Marais #Blazi…  R    (11,13)    0.0210     899.81     12     11
+   24  Hippocampe des Marais #yo…  B    (11,11)   22.0020     831.17     12     12
+   25  Serpent des Marais #Blazi…  R    (12,13)    0.0226     899.79     13     12
+   26  Hippocampe des Marais #yo…  B      (7,9)   21.1192     810.05     13     13
+   27  Serpent des Marais #Blazi…  R    (13,12)    0.0219     899.77     14     13
+
+======================================================================

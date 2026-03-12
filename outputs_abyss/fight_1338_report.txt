@@ -1,0 +1,60 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 35
+  winner                      : Crabe géant des Caraïbes #ABP_W_MCTS_09
+  player_R                    : Crabe géant des Caraïbes #ABP_W_MCTS_09
+  player_B                    : Méduse Tranchées #Charles
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 458.26
+  time_left_B                 : 899.93
+  time_used_R                 : 441.74
+  time_used_B                 : 0.07
+  avg_time_per_move_R         : 24.5409
+  avg_time_per_move_B         : 0.0042
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0004     900.00      1      0
+    2  Méduse Tranchées #Charles   B      (6,7)    0.0000     900.00      1      1
+    3  Crabe géant des Caraïbes …  R     (3,11)   41.0439     858.96      2      1
+    4  Méduse Tranchées #Charles   B     (0,11)    0.0058     899.99      2      2
+    5  Crabe géant des Caraïbes …  R      (6,9)   40.9302     818.03      3      2
+    6  Méduse Tranchées #Charles   B     (0,12)    0.0043     899.99      3      3
+    7  Crabe géant des Caraïbes …  R      (1,9)   40.9517     777.07      4      3
+    8  Méduse Tranchées #Charles   B     (2,10)    0.0051     899.98      4      4
+    9  Crabe géant des Caraïbes …  R     (0,13)   38.4890     738.58      5      4
+   10  Méduse Tranchées #Charles   B     (1,12)    0.0042     899.98      5      5
+   11  Crabe géant des Caraïbes …  R     (1,13)   41.1875     697.40      6      5
+   12  Méduse Tranchées #Charles   B     (2,12)    0.0042     899.98      6      6
+   13  Crabe géant des Caraïbes …  R     (2,13)   40.1210     657.28      7      6
+   14  Méduse Tranchées #Charles   B     (3,12)    0.0043     899.97      7      7
+   15  Crabe géant des Caraïbes …  R     (3,13)   41.1117     616.16      8      7
+   16  Méduse Tranchées #Charles   B     (4,12)    0.0042     899.97      8      8
+   17  Crabe géant des Caraïbes …  R     (4,13)   27.1740     588.99      9      8
+   18  Méduse Tranchées #Charles   B     (5,12)    0.0042     899.96      9      9
+   19  Crabe géant des Caraïbes …  R     (5,13)   32.4994     556.49     10      9
+   20  Méduse Tranchées #Charles   B     (6,12)    0.0042     899.96     10     10
+   21  Crabe géant des Caraïbes …  R     (6,13)   27.1386     529.35     11     10
+   22  Méduse Tranchées #Charles   B     (7,12)    0.0041     899.96     11     11
+   23  Crabe géant des Caraïbes …  R     (7,13)   12.7184     516.63     12     11
+   24  Méduse Tranchées #Charles   B     (8,12)    0.0040     899.95     12     12
+   25  Crabe géant des Caraïbes …  R     (8,13)   17.0425     499.59     13     12
+   26  Méduse Tranchées #Charles   B     (9,12)    0.0039     899.95     13     13
+   27  Crabe géant des Caraïbes …  R     (9,13)   12.7055     486.89     14     13
+   28  Méduse Tranchées #Charles   B    (10,12)    0.0078     899.94     14     14
+   29  Crabe géant des Caraïbes …  R    (10,13)   15.3747     471.51     15     14
+   30  Méduse Tranchées #Charles   B    (11,12)    0.0077     899.93     15     15
+   31  Crabe géant des Caraïbes …  R    (11,13)   10.6283     460.88     16     15
+   32  Méduse Tranchées #Charles   B    (12,12)    0.0023     899.93     16     16
+   33  Crabe géant des Caraïbes …  R    (12,13)    2.6187     458.26     17     16
+   34  Méduse Tranchées #Charles   B    (13,12)    0.0009     899.93     17     17
+   35  Crabe géant des Caraïbes …  R    (13,13)    0.0004     458.26     18     17
+
+======================================================================

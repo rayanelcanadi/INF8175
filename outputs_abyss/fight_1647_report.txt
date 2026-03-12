@@ -1,0 +1,84 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 59
+  winner                      : Thon des Océans #GiantDad
+  player_R                    : Thon des Océans #GiantDad
+  player_B                    : Serpent des Marais #BlazingFastv10
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 138.14
+  time_left_B                 : 882.99
+  time_used_R                 : 761.86
+  time_used_B                 : 17.01
+  avg_time_per_move_R         : 25.3955
+  avg_time_per_move_B         : 0.5867
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Thon des Océans #GiantDad   R      (6,6)    0.0006     900.00      1      0
+    2  Serpent des Marais #Blazi…  B      (7,7)    0.0004     900.00      1      1
+    3  Thon des Océans #GiantDad   R      (8,5)   40.0076     859.99      2      1
+    4  Serpent des Marais #Blazi…  B      (9,5)    0.5003     899.50      2      2
+    5  Thon des Océans #GiantDad   R     (10,3)   40.0066     819.99      3      2
+    6  Serpent des Marais #Blazi…  B      (9,4)    0.5004     899.00      3      3
+    7  Thon des Océans #GiantDad   R      (8,6)   40.0066     779.98      4      3
+    8  Serpent des Marais #Blazi…  B      (9,6)    0.5007     898.50      4      4
+    9  Thon des Océans #GiantDad   R      (9,3)   16.4218     763.56      5      4
+   10  Serpent des Marais #Blazi…  B      (8,4)    0.5005     898.00      5      5
+   11  Thon des Océans #GiantDad   R      (8,3)   18.0112     745.55      6      5
+   12  Serpent des Marais #Blazi…  B     (11,3)    0.5002     897.50      6      6
+   13  Thon des Océans #GiantDad   R     (12,1)   40.0064     705.54      7      6
+   14  Serpent des Marais #Blazi…  B     (11,2)    0.5004     897.00      7      7
+   15  Thon des Océans #GiantDad   R     (11,1)   40.0099     665.53      8      7
+   16  Serpent des Marais #Blazi…  B     (10,2)    0.5009     896.50      8      8
+   17  Thon des Océans #GiantDad   R     (10,1)   40.0123     625.52      9      8
+   18  Serpent des Marais #Blazi…  B      (9,2)    0.5012     896.00      9      9
+   19  Thon des Océans #GiantDad   R      (9,1)   40.0105     585.51     10      9
+   20  Serpent des Marais #Blazi…  B     (10,4)    0.5001     895.50     10     10
+   21  Thon des Océans #GiantDad   R      (7,2)   40.0150     545.49     11     10
+   22  Serpent des Marais #Blazi…  B      (8,7)    0.5003     894.99     11     11
+   23  Thon des Océans #GiantDad   R     (13,1)   40.0046     505.49     12     11
+   24  Serpent des Marais #Blazi…  B      (6,3)    0.5003     894.49     12     12
+   25  Thon des Océans #GiantDad   R      (8,2)   18.1682     487.32     13     12
+   26  Serpent des Marais #Blazi…  B      (6,2)    0.5001     893.99     13     13
+   27  Thon des Océans #GiantDad   R      (7,4)   40.0041     447.31     14     13
+   28  Serpent des Marais #Blazi…  B      (6,4)    0.5002     893.49     14     14
+   29  Thon des Océans #GiantDad   R      (5,6)   20.7317     426.58     15     14
+   30  Serpent des Marais #Blazi…  B      (4,6)    0.5003     892.99     15     15
+   31  Thon des Océans #GiantDad   R      (3,8)   19.4111     407.17     16     15
+   32  Serpent des Marais #Blazi…  B      (4,7)    0.5002     892.49     16     16
+   33  Thon des Océans #GiantDad   R      (5,5)   35.4000     371.77     17     16
+   34  Serpent des Marais #Blazi…  B      (4,5)    0.5012     891.99     17     17
+   35  Thon des Océans #GiantDad   R      (5,4)   17.8719     353.90     18     17
+   36  Serpent des Marais #Blazi…  B      (4,4)    0.5011     891.49     18     18
+   37  Thon des Océans #GiantDad   R      (5,3)   14.4336     339.47     19     18
+   38  Serpent des Marais #Blazi…  B      (4,3)    0.5001     890.99     19     19
+   39  Thon des Océans #GiantDad   R      (4,8)   25.6536     313.81     20     19
+   40  Serpent des Marais #Blazi…  B      (5,7)    0.5001     890.49     20     20
+   41  Thon des Océans #GiantDad   R      (5,1)   23.6269     290.19     21     20
+   42  Serpent des Marais #Blazi…  B      (5,8)    0.5002     889.99     21     21
+   43  Thon des Océans #GiantDad   R      (4,2)   24.0560     266.13     22     21
+   44  Serpent des Marais #Blazi…  B      (5,2)    0.5004     889.49     22     22
+   45  Thon des Océans #GiantDad   R      (7,0)   21.8370     244.29     23     22
+   46  Serpent des Marais #Blazi…  B      (7,1)    0.5002     888.99     23     23
+   47  Thon des Océans #GiantDad   R      (8,0)   19.8495     224.44     24     23
+   48  Serpent des Marais #Blazi…  B      (4,9)    1.2012     887.79     24     24
+   49  Thon des Océans #GiantDad   R      (6,0)   18.0495     206.39     25     24
+   50  Serpent des Marais #Blazi…  B      (3,3)    1.2001     886.59     25     25
+   51  Thon des Océans #GiantDad   R      (3,2)   16.4324     189.96     26     25
+   52  Serpent des Marais #Blazi…  B      (2,3)    1.2007     885.39     26     26
+   53  Thon des Océans #GiantDad   R      (2,2)   14.9731     174.99     27     26
+   54  Serpent des Marais #Blazi…  B      (1,3)    1.2003     884.19     27     27
+   55  Thon des Océans #GiantDad   R      (1,2)   13.6465     161.34     28     27
+   56  Serpent des Marais #Blazi…  B      (0,3)    1.2010     882.99     28     28
+   57  Thon des Océans #GiantDad   R      (0,2)   12.4556     148.89     29     28
+   58  Serpent des Marais #Blazi…  B      (8,1)    0.0015     882.99     29     29
+   59  Thon des Océans #GiantDad   R      (9,0)   10.7514     138.14     30     29
+
+======================================================================

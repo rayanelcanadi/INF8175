@@ -1,0 +1,55 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 30
+  winner                      : Crabe géant des Caraïbes #ABP_W_MCTS_06
+  player_R                    : Méduse Tranchées #Albert
+  player_B                    : Crabe géant des Caraïbes #ABP_W_MCTS_06
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 762.23
+  time_left_B                 : 792.44
+  time_used_R                 : 137.77
+  time_used_B                 : 107.56
+  avg_time_per_move_R         : 9.1848
+  avg_time_per_move_B         : 7.1707
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Méduse Tranchées #Albert    R      (9,5)    9.1860     890.81      1      0
+    2  Crabe géant des Caraïbes …  B      (7,7)    0.0004     900.00      1      1
+    3  Méduse Tranchées #Albert    R     (11,4)    9.1857     881.63      2      1
+    4  Crabe géant des Caraïbes …  B      (8,5)   10.1549     889.84      2      2
+    5  Méduse Tranchées #Albert    R      (8,6)    9.1850     872.44      3      2
+    6  Crabe géant des Caraïbes …  B      (7,6)    2.3631     887.48      3      3
+    7  Méduse Tranchées #Albert    R     (12,4)    9.1853     863.26      4      3
+    8  Crabe géant des Caraïbes …  B      (7,8)   10.0792     877.40      4      4
+    9  Méduse Tranchées #Albert    R      (8,7)    9.1849     854.07      5      4
+   10  Crabe géant des Caraïbes …  B      (7,9)    9.1612     868.24      5      5
+   11  Méduse Tranchées #Albert    R     (6,11)    9.1850     844.89      6      5
+   12  Crabe géant des Caraïbes …  B     (7,10)    6.3309     861.91      6      6
+   13  Méduse Tranchées #Albert    R     (7,11)    9.1843     835.70      7      6
+   14  Crabe géant des Caraïbes …  B     (8,10)    2.2378     859.67      7      7
+   15  Méduse Tranchées #Albert    R      (9,4)    9.1849     826.52      8      7
+   16  Crabe géant des Caraïbes …  B      (8,4)    5.2005     854.47      8      8
+   17  Méduse Tranchées #Albert    R      (9,3)    9.1841     817.33      9      8
+   18  Crabe géant des Caraïbes …  B      (8,3)    6.0682     848.40      9      9
+   19  Méduse Tranchées #Albert    R      (9,2)    9.1841     808.15     10      9
+   20  Crabe géant des Caraïbes …  B      (8,2)    7.6150     840.79     10     10
+   21  Méduse Tranchées #Albert    R      (9,1)    9.1839     798.97     11     10
+   22  Crabe géant des Caraïbes …  B      (8,1)    6.2137     834.57     11     11
+   23  Méduse Tranchées #Albert    R      (9,8)    9.1850     789.78     12     11
+   24  Crabe géant des Caraïbes …  B     (8,11)   14.0269     820.55     12     12
+   25  Méduse Tranchées #Albert    R     (10,4)    9.1836     780.60     13     12
+   26  Crabe géant des Caraïbes …  B      (9,0)   14.0384     806.51     13     13
+   27  Méduse Tranchées #Albert    R     (10,9)    9.1850     771.41     14     13
+   28  Crabe géant des Caraïbes …  B     (7,12)   14.0703     792.44     14     14
+   29  Méduse Tranchées #Albert    R      (8,8)    9.1851     762.23     15     14
+   30  Crabe géant des Caraïbes …  B     (6,13)    0.0003     792.44     15     15
+
+======================================================================

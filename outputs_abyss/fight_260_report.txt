@@ -1,0 +1,57 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 32
+  winner                      : Hippocampe des Marais #youpudding69
+  player_R                    : Crabe géant des Caraïbes #LMCTS_02
+  player_B                    : Hippocampe des Marais #youpudding69
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 776.13
+  time_left_B                 : 790.75
+  time_used_R                 : 123.87
+  time_used_B                 : 109.25
+  avg_time_per_move_R         : 7.7419
+  avg_time_per_move_B         : 6.8281
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,6)    0.0001     900.00      1      0
+    2  Hippocampe des Marais #yo…  B      (1,5)    0.5832     899.42      1      1
+    3  Crabe géant des Caraïbes …  R      (6,8)    0.0000     900.00      2      1
+    4  Hippocampe des Marais #yo…  B      (1,7)    0.4491     898.97      2      2
+    5  Crabe géant des Caraïbes …  R      (9,5)    0.0000     900.00      3      2
+    6  Hippocampe des Marais #yo…  B      (1,8)    0.4676     898.50      3      3
+    7  Crabe géant des Caraïbes …  R      (5,9)    9.5062     890.49      4      3
+    8  Hippocampe des Marais #yo…  B     (1,12)    0.4802     898.02      4      4
+    9  Crabe géant des Caraïbes …  R     (10,7)    9.5491     880.94      5      4
+   10  Hippocampe des Marais #yo…  B     (1,10)    5.2448     892.78      5      5
+   11  Crabe géant des Caraïbes …  R      (9,7)    9.5507     871.39      6      5
+   12  Hippocampe des Marais #yo…  B      (1,6)    4.8473     887.93      6      6
+   13  Crabe géant des Caraïbes …  R     (2,13)    9.5226     861.87      7      6
+   14  Hippocampe des Marais #yo…  B      (1,9)    4.8880     883.04      7      7
+   15  Crabe géant des Caraïbes …  R      (2,4)    9.4966     852.37      8      7
+   16  Hippocampe des Marais #yo…  B      (3,1)    5.0097     878.03      8      8
+   17  Crabe géant des Caraïbes …  R     (10,5)    9.5547     842.82      9      8
+   18  Hippocampe des Marais #yo…  B      (3,4)    4.5095     873.52      9      9
+   19  Crabe géant des Caraïbes …  R     (12,3)    9.4755     833.34     10      9
+   20  Hippocampe des Marais #yo…  B      (4,3)    4.3315     869.19     10     10
+   21  Crabe géant des Caraïbes …  R      (3,2)    9.5621     823.78     11     10
+   22  Hippocampe des Marais #yo…  B      (6,0)    4.1989     864.99     11     11
+   23  Crabe géant des Caraïbes …  R     (3,11)    9.5190     814.26     12     11
+   24  Hippocampe des Marais #yo…  B      (2,5)   20.9095     844.08     12     12
+   25  Crabe géant des Caraïbes …  R      (0,3)    9.5065     804.76     13     12
+   26  Hippocampe des Marais #yo…  B     (1,11)   17.3658     826.71     13     13
+   27  Crabe géant des Caraïbes …  R     (7,13)    9.5228     795.23     14     13
+   28  Hippocampe des Marais #yo…  B     (1,13)   16.6129     810.10     14     14
+   29  Crabe géant des Caraïbes …  R    (10,11)    9.5568     785.68     15     14
+   30  Hippocampe des Marais #yo…  B      (5,2)   13.3206     796.78     15     15
+   31  Crabe géant des Caraïbes …  R    (13,13)    9.5482     776.13     16     15
+   32  Hippocampe des Marais #yo…  B      (5,1)    6.0304     790.75     16     16
+
+======================================================================

@@ -1,0 +1,76 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 51
+  winner                      : Crabe géant des Caraïbes #RANKER_05
+  player_R                    : Crabe géant des Caraïbes #RANKER_05
+  player_B                    : Barracuda des Marais #TheBestHexKiller
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 65.49
+  time_left_B                 : 849.41
+  time_used_R                 : 834.51
+  time_used_B                 : 50.59
+  avg_time_per_move_R         : 32.0966
+  avg_time_per_move_B         : 2.0235
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0004     900.00      1      0
+    2  Barracuda des Marais #The…  B      (7,6)    0.0032     900.00      1      1
+    3  Crabe géant des Caraïbes …  R      (6,7)   65.1724     834.83      2      1
+    4  Barracuda des Marais #The…  B      (5,7)    2.5028     897.49      2      2
+    5  Crabe géant des Caraïbes …  R      (5,8)   65.1776     769.65      3      2
+    6  Barracuda des Marais #The…  B      (6,6)    0.0039     897.49      3      3
+    7  Crabe géant des Caraïbes …  R      (4,8)   33.3387     736.31      4      3
+    8  Barracuda des Marais #The…  B      (2,9)    3.8910     893.60      4      4
+    9  Crabe géant des Caraïbes …  R     (2,10)   65.1025     671.21      5      4
+   10  Barracuda des Marais #The…  B     (1,10)    3.3263     890.27      5      5
+   11  Crabe géant des Caraïbes …  R     (1,11)   65.1724     606.04      6      5
+   12  Barracuda des Marais #The…  B      (3,9)    3.0429     887.23      6      6
+   13  Crabe géant des Caraïbes …  R     (3,10)   65.0297     541.01      7      6
+   14  Barracuda des Marais #The…  B      (4,9)    3.4187     883.81      7      7
+   15  Crabe géant des Caraïbes …  R      (4,7)   65.0091     476.00      8      7
+   16  Barracuda des Marais #The…  B      (2,8)    3.6118     880.20      8      8
+   17  Crabe géant des Caraïbes …  R     (4,10)   65.1133     410.88      9      8
+   18  Barracuda des Marais #The…  B      (5,9)    1.2929     878.91      9      9
+   19  Crabe géant des Caraïbes …  R     (5,10)   24.5105     386.37     10      9
+   20  Barracuda des Marais #The…  B      (6,9)    2.4631     876.44     10     10
+   21  Crabe géant des Caraïbes …  R     (6,10)   33.7604     352.61     11     10
+   22  Barracuda des Marais #The…  B      (7,9)    1.6848     874.76     11     11
+   23  Crabe géant des Caraïbes …  R     (7,10)   44.2650     308.35     12     11
+   24  Barracuda des Marais #The…  B      (8,9)    2.2754     872.48     12     12
+   25  Crabe géant des Caraïbes …  R     (8,10)   51.5634     256.78     13     12
+   26  Barracuda des Marais #The…  B      (9,9)    2.1005     870.38     13     13
+   27  Crabe géant des Caraïbes …  R     (0,11)   42.9688     213.82     14     13
+   28  Barracuda des Marais #The…  B     (9,10)    1.3338     869.05     14     14
+   29  Crabe géant des Caraïbes …  R     (8,12)   35.6651     178.15     15     14
+   30  Barracuda des Marais #The…  B     (8,11)    2.1727     866.88     15     15
+   31  Crabe géant des Caraïbes …  R     (7,12)    8.3817     169.77     16     15
+   32  Barracuda des Marais #The…  B     (7,11)    1.3202     865.56     16     16
+   33  Crabe géant des Caraïbes …  R     (6,12)   13.1029     156.67     17     16
+   34  Barracuda des Marais #The…  B     (6,11)    1.5039     864.05     17     17
+   35  Crabe géant des Caraïbes …  R     (5,12)   12.3154     144.35     18     17
+   36  Barracuda des Marais #The…  B     (5,11)    1.5291     862.52     18     18
+   37  Crabe géant des Caraïbes …  R     (4,12)   12.0167     132.33     19     18
+   38  Barracuda des Marais #The…  B     (4,11)    1.6018     860.92     19     19
+   39  Crabe géant des Caraïbes …  R     (3,12)    8.1501     124.18     20     19
+   40  Barracuda des Marais #The…  B      (2,7)    1.8924     859.03     20     20
+   41  Crabe géant des Caraïbes …  R     (9,11)   20.7917     103.39     21     20
+   42  Barracuda des Marais #The…  B      (2,0)    2.5866     856.44     21     21
+   43  Crabe géant des Caraïbes …  R     (3,11)   14.0416      89.35     22     21
+   44  Barracuda des Marais #The…  B    (10,10)    1.8968     854.55     22     22
+   45  Crabe géant des Caraïbes …  R    (10,11)    9.4543      79.90     23     22
+   46  Barracuda des Marais #The…  B    (11,10)    2.3857     852.16     23     23
+   47  Crabe géant des Caraïbes …  R    (11,11)   12.0194      67.88     24     23
+   48  Barracuda des Marais #The…  B    (12,10)    2.7454     849.41     24     24
+   49  Crabe géant des Caraïbes …  R    (12,11)    2.3876      65.49     25     24
+   50  Barracuda des Marais #The…  B    (13,10)    0.0024     849.41     25     25
+   51  Crabe géant des Caraïbes …  R    (13,11)    0.0004      65.49     26     25
+
+======================================================================

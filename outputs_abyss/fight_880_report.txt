@@ -1,0 +1,57 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 32
+  winner                      : Serpent des Marais #BlazingFastv8
+  player_R                    : Hippocampe des Abysses #TestAgent
+  player_B                    : Serpent des Marais #BlazingFastv8
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 851.99
+  time_left_B                 : 692.55
+  time_used_R                 : 48.01
+  time_used_B                 : 207.45
+  avg_time_per_move_R         : 3.0009
+  avg_time_per_move_B         : 12.9659
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Hippocampe des Abysses #T…  R      (0,1)    3.0006     897.00      1      0
+    2  Serpent des Marais #Blazi…  B      (7,7)    4.2924     895.71      1      1
+    3  Hippocampe des Abysses #T…  R      (1,0)    3.0016     894.00      2      1
+    4  Serpent des Marais #Blazi…  B      (7,0)   16.1531     879.55      2      2
+    5  Hippocampe des Abysses #T…  R      (7,1)    3.0009     891.00      3      2
+    6  Serpent des Marais #Blazi…  B      (6,1)   19.6514     859.90      3      3
+    7  Hippocampe des Abysses #T…  R      (0,2)    3.0010     888.00      4      3
+    8  Serpent des Marais #Blazi…  B      (6,2)   19.1431     840.76      4      4
+    9  Hippocampe des Abysses #T…  R      (0,3)    3.0013     884.99      5      4
+   10  Serpent des Marais #Blazi…  B      (6,3)   18.5299     822.23      5      5
+   11  Hippocampe des Abysses #T…  R      (0,4)    3.0001     881.99      6      5
+   12  Serpent des Marais #Blazi…  B      (6,4)   18.3524     803.88      6      6
+   13  Hippocampe des Abysses #T…  R      (0,5)    3.0005     878.99      7      6
+   14  Serpent des Marais #Blazi…  B      (6,5)   14.5759     789.30      7      7
+   15  Hippocampe des Abysses #T…  R      (0,6)    3.0003     875.99      8      7
+   16  Serpent des Marais #Blazi…  B      (7,5)   13.6258     775.68      8      8
+   17  Hippocampe des Abysses #T…  R      (7,6)    3.0002     872.99      9      8
+   18  Serpent des Marais #Blazi…  B      (6,6)   13.2411     762.43      9      9
+   19  Hippocampe des Abysses #T…  R      (0,7)    3.0007     869.99     10      9
+   20  Serpent des Marais #Blazi…  B      (6,7)   13.0521     749.38     10     10
+   21  Hippocampe des Abysses #T…  R      (0,9)    3.0019     866.99     11     10
+   22  Serpent des Marais #Blazi…  B      (6,8)   12.5621     736.82     11     11
+   23  Hippocampe des Abysses #T…  R      (1,9)    3.0017     863.99     12     11
+   24  Serpent des Marais #Blazi…  B      (6,9)   11.9813     724.84     12     12
+   25  Hippocampe des Abysses #T…  R     (1,10)    3.0013     860.99     13     12
+   26  Serpent des Marais #Blazi…  B     (6,10)   12.8547     711.98     13     13
+   27  Hippocampe des Abysses #T…  R     (1,11)    3.0005     857.99     14     13
+   28  Serpent des Marais #Blazi…  B     (6,11)   17.1184     694.87     14     14
+   29  Hippocampe des Abysses #T…  R     (1,12)    3.0007     854.99     15     14
+   30  Serpent des Marais #Blazi…  B     (6,12)    2.2976     692.57     15     15
+   31  Hippocampe des Abysses #T…  R     (1,13)    3.0006     851.99     16     15
+   32  Serpent des Marais #Blazi…  B     (5,13)    0.0229     692.55     16     16
+
+======================================================================

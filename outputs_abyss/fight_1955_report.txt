@@ -1,0 +1,55 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 30
+  winner                      : Raie Manta de l'Atlantide #AtlasV7
+  player_R                    : Crabe géant des Caraïbes #RANKER_01
+  player_B                    : Raie Manta de l'Atlantide #AtlasV7
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 443.69
+  time_left_B                 : 860.89
+  time_used_R                 : 456.31
+  time_used_B                 : 39.11
+  avg_time_per_move_R         : 30.4204
+  avg_time_per_move_B         : 2.6075
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,7)    0.0003     900.00      1      0
+    2  Raie Manta de l'Atlantide…  B      (6,7)    0.8555     899.14      1      1
+    3  Crabe géant des Caraïbes …  R      (6,8)   40.0130     859.99      2      1
+    4  Raie Manta de l'Atlantide…  B      (5,8)    1.3482     897.80      2      2
+    5  Crabe géant des Caraïbes …  R      (5,9)   40.2227     819.76      3      2
+    6  Raie Manta de l'Atlantide…  B      (4,9)    1.7819     896.01      3      3
+    7  Crabe géant des Caraïbes …  R     (4,10)   40.1571     779.61      4      3
+    8  Raie Manta de l'Atlantide…  B     (3,10)    2.2035     893.81      4      4
+    9  Crabe géant des Caraïbes …  R     (3,11)   40.2267     739.38      5      4
+   10  Raie Manta de l'Atlantide…  B     (2,11)    2.6477     891.16      5      5
+   11  Crabe géant des Caraïbes …  R     (2,12)   40.0540     699.33      6      5
+   12  Raie Manta de l'Atlantide…  B     (1,12)    2.6744     888.49      6      6
+   13  Crabe géant des Caraïbes …  R      (6,6)   40.0142     659.31      7      6
+   14  Raie Manta de l'Atlantide…  B      (7,6)    2.9834     885.51      7      7
+   15  Crabe géant des Caraïbes …  R      (7,5)   40.0335     619.28      8      7
+   16  Raie Manta de l'Atlantide…  B      (8,5)    3.0642     882.44      8      8
+   17  Crabe géant des Caraïbes …  R      (9,4)   40.1630     579.12      9      8
+   18  Raie Manta de l'Atlantide…  B      (8,4)    3.7542     878.69      9      9
+   19  Crabe géant des Caraïbes …  R     (1,13)    0.6892     578.43     10      9
+   20  Raie Manta de l'Atlantide…  B     (0,13)    3.4554     875.23     10     10
+   21  Crabe géant des Caraïbes …  R      (8,3)   40.0048     538.42     11     10
+   22  Raie Manta de l'Atlantide…  B      (7,4)    3.2042     872.03     11     11
+   23  Crabe géant des Caraïbes …  R      (7,3)   14.5016     523.92     12     11
+   24  Raie Manta de l'Atlantide…  B      (9,3)    3.4305     868.60     12     12
+   25  Crabe géant des Caraïbes …  R      (9,2)   40.1708     483.75     13     12
+   26  Raie Manta de l'Atlantide…  B     (10,2)    3.0586     865.54     13     13
+   27  Crabe géant des Caraïbes …  R     (10,1)   40.0543     443.69     14     13
+   28  Raie Manta de l'Atlantide…  B     (11,1)    2.5669     862.97     14     14
+   29  Crabe géant des Caraïbes …  R     (11,0)    0.0009     443.69     15     14
+   30  Raie Manta de l'Atlantide…  B     (12,0)    2.0834     860.89     15     15
+
+======================================================================

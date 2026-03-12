@@ -1,0 +1,56 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 31
+  winner                      : Sardine des Océans #MagnusCarlsHex_it169_rb3.5M_pl2.8_vl0.28
+  player_R                    : Sardine des Océans #MagnusCarlsHex_it169_rb3.5M_pl2.8_vl0.28
+  player_B                    : Serpent des Marais #BlazingFastv4
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 365.81
+  time_left_B                 : 695.49
+  time_used_R                 : 534.19
+  time_used_B                 : 204.51
+  avg_time_per_move_R         : 33.3866
+  avg_time_per_move_B         : 13.6342
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Sardine des Océans #Magnu…  R     (11,2)   26.4808     873.52      1      0
+    2  Serpent des Marais #Blazi…  B     (9,13)   15.3148     884.69      1      1
+    3  Sardine des Océans #Magnu…  R      (9,3)   26.4778     847.04      2      1
+    4  Serpent des Marais #Blazi…  B    (12,11)   15.2033     869.48      2      2
+    5  Sardine des Océans #Magnu…  R      (7,4)   26.4777     820.56      3      2
+    6  Serpent des Marais #Blazi…  B    (13,11)   15.1019     854.38      3      3
+    7  Sardine des Océans #Magnu…  R     (12,3)   26.4795     794.08      4      3
+    8  Serpent des Marais #Blazi…  B    (13,13)   14.9822     839.40      4      4
+    9  Sardine des Océans #Magnu…  R      (5,5)   39.7171     754.37      5      4
+   10  Serpent des Marais #Blazi…  B     (8,13)   14.8749     824.52      5      5
+   11  Sardine des Océans #Magnu…  R      (1,4)   39.1093     715.26      6      5
+   12  Serpent des Marais #Blazi…  B     (7,13)   14.7764     809.75      6      6
+   13  Sardine des Océans #Magnu…  R      (3,6)   38.3234     676.93      7      6
+   14  Serpent des Marais #Blazi…  B    (10,13)   14.6585     795.09      7      7
+   15  Sardine des Océans #Magnu…  R      (6,5)   37.6126     639.32      8      7
+   16  Serpent des Marais #Blazi…  B    (12,13)   14.5524     780.54      8      8
+   17  Sardine des Océans #Magnu…  R      (8,4)   36.8959     602.43      9      8
+   18  Serpent des Marais #Blazi…  B     (5,13)   14.4431     766.09      9      9
+   19  Sardine des Océans #Magnu…  R     (10,3)   36.1516     566.27     10      9
+   20  Serpent des Marais #Blazi…  B     (6,13)   14.3462     751.75     10     10
+   21  Sardine des Océans #Magnu…  R     (12,2)   35.3946     530.88     11     10
+   22  Serpent des Marais #Blazi…  B      (9,0)   14.2245     737.52     11     11
+   23  Sardine des Océans #Magnu…  R      (2,6)   34.6246     496.25     12     11
+   24  Serpent des Marais #Blazi…  B     (4,13)   14.1187     723.40     12     12
+   25  Sardine des Océans #Magnu…  R      (4,5)   33.8427     462.41     13     12
+   26  Serpent des Marais #Blazi…  B     (10,1)   14.0221     709.38     13     13
+   27  Sardine des Océans #Magnu…  R     (13,3)   33.0368     429.38     14     13
+   28  Serpent des Marais #Blazi…  B    (11,12)   13.8937     695.49     14     14
+   29  Sardine des Océans #Magnu…  R      (1,6)   32.2037     397.17     15     14
+   30  Serpent des Marais #Blazi…  B      (0,6)    0.0008     695.49     15     15
+   31  Sardine des Océans #Magnu…  R      (0,7)   31.3583     365.81     16     15
+
+======================================================================

@@ -1,0 +1,61 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 36
+  winner                      : Serpent des Marais #BlazingFastv2
+  player_R                    : Crabe géant des Caraïbes #MNABP_00
+  player_B                    : Serpent des Marais #BlazingFastv2
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 757.79
+  time_left_B                 : 899.65
+  time_used_R                 : 142.21
+  time_used_B                 : 0.35
+  avg_time_per_move_R         : 7.9007
+  avg_time_per_move_B         : 0.0193
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Caraïbes …  R      (7,6)    0.0001     900.00      1      0
+    2  Serpent des Marais #Blazi…  B     (13,0)    0.0096     899.99      1      1
+    3  Crabe géant des Caraïbes …  R      (6,8)    0.0000     900.00      2      1
+    4  Serpent des Marais #Blazi…  B     (13,1)    0.0084     899.98      2      2
+    5  Crabe géant des Caraïbes …  R      (9,5)    0.0000     900.00      3      2
+    6  Serpent des Marais #Blazi…  B     (13,2)    0.0104     899.97      3      3
+    7  Crabe géant des Caraïbes …  R     (13,3)    9.4947     890.51      4      3
+    8  Serpent des Marais #Blazi…  B     (12,3)    0.0109     899.96      4      4
+    9  Crabe géant des Caraïbes …  R     (11,4)    9.4789     881.03      5      4
+   10  Serpent des Marais #Blazi…  B     (12,4)    0.0122     899.95      5      5
+   11  Crabe géant des Caraïbes …  R     (11,5)    9.4781     871.55      6      5
+   12  Serpent des Marais #Blazi…  B     (13,4)    0.0142     899.93      6      6
+   13  Crabe géant des Caraïbes …  R     (13,5)    9.4825     862.07      7      6
+   14  Serpent des Marais #Blazi…  B     (12,5)    0.0148     899.92      7      7
+   15  Crabe géant des Caraïbes …  R     (11,6)    9.4820     852.58      8      7
+   16  Serpent des Marais #Blazi…  B     (12,6)    0.0333     899.89      8      8
+   17  Crabe géant des Caraïbes …  R     (12,7)    9.4802     843.10      9      8
+   18  Serpent des Marais #Blazi…  B     (13,6)    0.0175     899.87      9      9
+   19  Crabe géant des Caraïbes …  R     (11,7)    9.4807     833.62     10      9
+   20  Serpent des Marais #Blazi…  B     (13,7)    0.0191     899.85     10     10
+   21  Crabe géant des Caraïbes …  R     (13,8)    9.4779     824.14     11     10
+   22  Serpent des Marais #Blazi…  B     (12,8)    0.0182     899.83     11     11
+   23  Crabe géant des Caraïbes …  R     (12,9)    9.4817     814.66     12     11
+   24  Serpent des Marais #Blazi…  B     (11,9)    0.0216     899.81     12     12
+   25  Crabe géant des Caraïbes …  R    (10,10)    9.4778     805.19     13     12
+   26  Serpent des Marais #Blazi…  B    (11,10)    0.0237     899.79     13     13
+   27  Crabe géant des Caraïbes …  R    (10,11)    9.4818     795.70     14     13
+   28  Serpent des Marais #Blazi…  B    (12,10)    0.0242     899.76     14     14
+   29  Crabe géant des Caraïbes …  R    (11,11)    9.4812     786.22     15     14
+   30  Serpent des Marais #Blazi…  B    (13,10)    0.0254     899.74     15     15
+   31  Crabe géant des Caraïbes …  R    (12,11)    9.4770     776.75     16     15
+   32  Serpent des Marais #Blazi…  B    (13,11)    0.0275     899.71     16     16
+   33  Crabe géant des Caraïbes …  R    (12,12)    9.4769     767.27     17     16
+   34  Serpent des Marais #Blazi…  B    (13,12)    0.0284     899.68     17     17
+   35  Crabe géant des Caraïbes …  R    (13,13)    9.4811     757.79     18     17
+   36  Serpent des Marais #Blazi…  B    (12,13)    0.0285     899.65     18     18
+
+======================================================================

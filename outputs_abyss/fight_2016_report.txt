@@ -1,0 +1,132 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 107
+  winner                      : Crabe géant des Océans #Squeezie !!!!!!!! OMG C SQUEEZIE
+  player_R                    : Crabe géant des Océans #Squeezie !!!!!!!! OMG C SQUEEZIE
+  player_B                    : Serpent des Marais #BlazingFastv11
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 802.95
+  time_left_B                 : 899.96
+  time_used_R                 : 97.05
+  time_used_B                 : 0.04
+  avg_time_per_move_R         : 1.7972
+  avg_time_per_move_B         : 0.0007
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Crabe géant des Océans #S…  R      (7,7)    0.0010     900.00      1      0
+    2  Serpent des Marais #Blazi…  B      (7,6)    0.0117     899.99      1      1
+    3  Crabe géant des Océans #S…  R     (13,0)    6.9674     893.03      2      1
+    4  Serpent des Marais #Blazi…  B     (13,1)    0.0006     899.99      2      2
+    5  Crabe géant des Océans #S…  R      (1,2)    6.9867     886.04      3      2
+    6  Serpent des Marais #Blazi…  B     (13,2)    0.0006     899.99      3      3
+    7  Crabe géant des Océans #S…  R      (2,2)    7.0002     879.04      4      3
+    8  Serpent des Marais #Blazi…  B     (13,3)    0.0006     899.99      4      4
+    9  Crabe géant des Océans #S…  R      (4,1)    7.0176     872.03      5      4
+   10  Serpent des Marais #Blazi…  B     (13,4)    0.0005     899.99      5      5
+   11  Crabe géant des Océans #S…  R     (12,0)    7.0363     864.99      6      5
+   12  Serpent des Marais #Blazi…  B     (13,5)    0.0006     899.99      6      6
+   13  Crabe géant des Océans #S…  R     (11,0)    7.0588     857.93      7      6
+   14  Serpent des Marais #Blazi…  B     (13,6)    0.0006     899.98      7      7
+   15  Crabe géant des Océans #S…  R     (10,0)    7.0753     850.86      8      7
+   16  Serpent des Marais #Blazi…  B     (13,7)    0.0006     899.98      8      8
+   17  Crabe géant des Océans #S…  R      (9,0)    7.0939     843.76      9      8
+   18  Serpent des Marais #Blazi…  B     (13,8)    0.0006     899.98      9      9
+   19  Crabe géant des Océans #S…  R      (7,1)    7.1206     836.64     10      9
+   20  Serpent des Marais #Blazi…  B     (13,9)    0.0006     899.98     10     10
+   21  Crabe géant des Océans #S…  R      (6,0)    7.1331     829.51     11     10
+   22  Serpent des Marais #Blazi…  B    (13,10)    0.0005     899.98     11     11
+   23  Crabe géant des Océans #S…  R      (0,3)    1.7662     827.74     12     11
+   24  Serpent des Marais #Blazi…  B    (13,11)    0.0005     899.98     12     12
+   25  Crabe géant des Océans #S…  R      (6,7)    0.8510     826.89     13     12
+   26  Serpent des Marais #Blazi…  B    (13,12)    0.0005     899.98     13     13
+   27  Crabe géant des Océans #S…  R      (6,8)    0.8404     826.05     14     13
+   28  Serpent des Marais #Blazi…  B    (12,13)    0.0006     899.98     14     14
+   29  Crabe géant des Océans #S…  R      (7,8)    0.7541     825.30     15     14
+   30  Serpent des Marais #Blazi…  B    (13,13)    0.0005     899.98     15     15
+   31  Crabe géant des Océans #S…  R      (8,7)    0.7463     824.55     16     15
+   32  Serpent des Marais #Blazi…  B      (5,8)    0.0005     899.98     16     16
+   33  Crabe géant des Océans #S…  R      (8,6)    0.7410     823.81     17     16
+   34  Serpent des Marais #Blazi…  B      (5,7)    0.0005     899.98     17     17
+   35  Crabe géant des Océans #S…  R      (6,6)    0.7377     823.07     18     17
+   36  Serpent des Marais #Blazi…  B      (6,5)    0.0005     899.98     18     18
+   37  Crabe géant des Océans #S…  R      (5,6)    0.7003     822.37     19     18
+   38  Serpent des Marais #Blazi…  B      (8,5)    0.0005     899.98     19     19
+   39  Crabe géant des Océans #S…  R      (7,5)    0.6884     821.68     20     19
+   40  Serpent des Marais #Blazi…  B     (10,3)    0.0005     899.98     20     20
+   41  Crabe géant des Océans #S…  R      (6,9)    0.6428     821.04     21     20
+   42  Serpent des Marais #Blazi…  B     (12,1)    0.0005     899.98     21     21
+   43  Crabe géant des Océans #S…  R      (5,9)    0.6708     820.37     22     21
+   44  Serpent des Marais #Blazi…  B     (11,1)    0.0005     899.98     22     22
+   45  Crabe géant des Océans #S…  R      (7,9)    0.6216     819.75     23     22
+   46  Serpent des Marais #Blazi…  B      (9,4)    0.0005     899.98     23     23
+   47  Crabe géant des Océans #S…  R      (8,8)    0.6292     819.12     24     23
+   48  Serpent des Marais #Blazi…  B     (10,2)    0.0005     899.98     24     24
+   49  Crabe géant des Océans #S…  R      (9,6)    0.6192     818.50     25     24
+   50  Serpent des Marais #Blazi…  B     (11,3)    0.0005     899.98     25     25
+   51  Crabe géant des Océans #S…  R      (9,7)    0.5975     817.90     26     25
+   52  Serpent des Marais #Blazi…  B     (11,2)    0.0005     899.97     26     26
+   53  Crabe géant des Océans #S…  R      (9,5)    0.5829     817.32     27     26
+   54  Serpent des Marais #Blazi…  B     (12,3)    0.0005     899.97     27     27
+   55  Crabe géant des Océans #S…  R     (6,10)    0.5804     816.74     28     27
+   56  Serpent des Marais #Blazi…  B     (10,4)    0.0005     899.97     28     28
+   57  Crabe géant des Océans #S…  R     (5,10)    0.5735     816.17     29     28
+   58  Serpent des Marais #Blazi…  B      (4,6)    0.0005     899.97     29     29
+   59  Crabe géant des Océans #S…  R      (4,7)    0.5667     815.60     30     29
+   60  Serpent des Marais #Blazi…  B      (5,5)    0.0005     899.97     30     30
+   61  Crabe géant des Océans #S…  R     (10,5)    0.5597     815.04     31     30
+   62  Serpent des Marais #Blazi…  B      (4,5)    0.0005     899.97     31     31
+   63  Crabe géant des Océans #S…  R     (10,6)    0.5505     814.49     32     31
+   64  Serpent des Marais #Blazi…  B     (11,4)    0.0005     899.97     32     32
+   65  Crabe géant des Océans #S…  R     (11,5)    0.5429     813.95     33     32
+   66  Serpent des Marais #Blazi…  B     (12,5)    0.0005     899.97     33     33
+   67  Crabe géant des Océans #S…  R     (11,6)    0.5377     813.41     34     33
+   68  Serpent des Marais #Blazi…  B     (12,2)    0.0005     899.97     34     34
+   69  Crabe géant des Océans #S…  R     (10,7)    0.5331     812.88     35     34
+   70  Serpent des Marais #Blazi…  B      (8,4)    0.0005     899.97     35     35
+   71  Crabe géant des Océans #S…  R      (9,8)    0.5220     812.35     36     35
+   72  Serpent des Marais #Blazi…  B      (9,3)    0.0005     899.97     36     36
+   73  Crabe géant des Océans #S…  R      (8,9)    0.5105     811.84     37     36
+   74  Serpent des Marais #Blazi…  B     (10,1)    0.0005     899.97     37     37
+   75  Crabe géant des Océans #S…  R     (7,10)    0.5023     811.34     38     37
+   76  Serpent des Marais #Blazi…  B      (6,4)    0.0005     899.97     38     38
+   77  Crabe géant des Océans #S…  R      (7,4)    0.4995     810.84     39     38
+   78  Serpent des Marais #Blazi…  B      (6,2)    0.0005     899.97     39     39
+   79  Crabe géant des Océans #S…  R     (12,4)    0.4933     810.35     40     39
+   80  Serpent des Marais #Blazi…  B      (6,3)    0.0005     899.97     40     40
+   81  Crabe géant des Océans #S…  R     (11,7)    0.4898     809.86     41     40
+   82  Serpent des Marais #Blazi…  B      (5,3)    0.0005     899.97     41     41
+   83  Crabe géant des Océans #S…  R     (12,6)    0.4829     809.38     42     41
+   84  Serpent des Marais #Blazi…  B      (5,4)    0.0005     899.97     42     42
+   85  Crabe géant des Océans #S…  R     (12,7)    0.4910     808.88     43     42
+   86  Serpent des Marais #Blazi…  B    (12,12)    0.0005     899.97     43     43
+   87  Crabe géant des Océans #S…  R     (10,8)    0.4823     808.40     44     43
+   88  Serpent des Marais #Blazi…  B      (4,4)    0.0005     899.97     44     44
+   89  Crabe géant des Océans #S…  R     (11,8)    0.4840     807.92     45     44
+   90  Serpent des Marais #Blazi…  B     (8,10)    0.0005     899.97     45     45
+   91  Crabe géant des Océans #S…  R      (9,9)    0.4761     807.44     46     45
+   92  Serpent des Marais #Blazi…  B      (8,3)    0.0005     899.96     46     46
+   93  Crabe géant des Océans #S…  R      (7,3)    0.4635     806.98     47     46
+   94  Serpent des Marais #Blazi…  B      (7,2)    0.0005     899.96     47     47
+   95  Crabe géant des Océans #S…  R     (12,8)    0.4472     806.53     48     47
+   96  Serpent des Marais #Blazi…  B      (8,1)    0.0004     899.96     48     48
+   97  Crabe géant des Océans #S…  R      (8,0)    0.9451     805.59     49     48
+   98  Serpent des Marais #Blazi…  B      (7,0)    0.0005     899.96     49     49
+   99  Crabe géant des Océans #S…  R      (6,1)    0.9118     804.67     50     49
+  100  Serpent des Marais #Blazi…  B     (7,11)    0.0004     899.96     50     50
+  101  Crabe géant des Océans #S…  R     (10,9)    0.4458     804.23     51     50
+  102  Serpent des Marais #Blazi…  B      (4,3)    0.0004     899.96     51     51
+  103  Crabe géant des Océans #S…  R     (11,9)    0.4325     803.80     52     51
+  104  Serpent des Marais #Blazi…  B      (5,2)    0.0004     899.96     52     52
+  105  Crabe géant des Océans #S…  R      (5,1)    0.4291     803.37     53     52
+  106  Serpent des Marais #Blazi…  B    (10,10)    0.0004     899.96     53     53
+  107  Crabe géant des Océans #S…  R      (3,2)    0.4155     802.95     54     53
+
+======================================================================

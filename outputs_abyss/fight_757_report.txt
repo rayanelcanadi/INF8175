@@ -1,0 +1,71 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 46
+  winner                      : Crabe géant des Caraïbes #ABP_W_MCTS_05
+  player_R                    : Corail-lab #Atoll
+  player_B                    : Crabe géant des Caraïbes #ABP_W_MCTS_05
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 747.1
+  time_left_B                 : 696.56
+  time_used_R                 : 152.9
+  time_used_B                 : 203.44
+  avg_time_per_move_R         : 6.648
+  avg_time_per_move_B         : 8.8452
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Corail-lab #Atoll           R      (9,8)    1.7086     898.29      1      0
+    2  Crabe géant des Caraïbes …  B      (7,7)    0.0003     900.00      1      1
+    3  Corail-lab #Atoll           R     (13,4)    2.6922     895.60      2      1
+    4  Crabe géant des Caraïbes …  B      (6,6)    0.0002     900.00      2      2
+    5  Corail-lab #Atoll           R     (7,10)    2.5944     893.00      3      2
+    6  Crabe géant des Caraïbes …  B      (5,8)    0.0002     900.00      3      3
+    7  Corail-lab #Atoll           R     (6,10)    2.6392     890.37      4      3
+    8  Crabe géant des Caraïbes …  B     (12,4)   10.0817     889.92      4      4
+    9  Corail-lab #Atoll           R     (2,12)    2.8068     887.56      5      4
+   10  Crabe géant des Caraïbes …  B     (1,12)   10.0408     879.88      5      5
+   11  Corail-lab #Atoll           R     (3,10)    3.8614     883.70      6      5
+   12  Crabe géant des Caraïbes …  B     (4,11)   10.0124     869.86      6      6
+   13  Corail-lab #Atoll           R     (11,6)    3.0388     880.66      7      6
+   14  Crabe géant des Caraïbes …  B     (4,10)   10.0496     859.81      7      7
+   15  Corail-lab #Atoll           R     (0,12)    4.3785     876.28      8      7
+   16  Crabe géant des Caraïbes …  B      (7,4)   14.0555     845.76      8      8
+   17  Corail-lab #Atoll           R     (12,5)    2.7306     873.55      9      8
+   18  Crabe géant des Caraïbes …  B     (4,12)   14.0865     831.67      9      9
+   19  Corail-lab #Atoll           R     (4,13)   17.8838     855.67     10      9
+   20  Crabe géant des Caraïbes …  B     (3,13)   14.0904     817.58     10     10
+   21  Corail-lab #Atoll           R      (9,6)   15.9295     839.74     11     10
+   22  Crabe géant des Caraïbes …  B      (9,3)   14.0816     803.50     11     11
+   23  Corail-lab #Atoll           R     (1,11)   17.5299     822.21     12     11
+   24  Crabe géant des Caraïbes …  B      (5,9)   14.0860     789.41     12     12
+   25  Corail-lab #Atoll           R     (2,11)   15.5642     806.64     13     12
+   26  Crabe géant des Caraïbes …  B      (8,3)   14.0573     775.36     13     13
+   27  Corail-lab #Atoll           R      (3,8)   14.0529     792.59     14     13
+   28  Crabe géant des Caraïbes …  B      (7,2)   14.1598     761.20     14     14
+   29  Corail-lab #Atoll           R      (8,5)    4.2862     788.30     15     14
+   30  Crabe géant des Caraïbes …  B      (7,3)    8.0803     753.12     15     15
+   31  Corail-lab #Atoll           R     (10,6)    2.9004     785.40     16     15
+   32  Crabe géant des Caraïbes …  B      (4,9)    8.0801     745.04     16     16
+   33  Corail-lab #Atoll           R      (8,6)    2.7944     782.61     17     16
+   34  Crabe géant des Caraïbes …  B      (6,9)    8.0335     737.00     17     17
+   35  Corail-lab #Atoll           R      (3,9)    3.3628     779.25     18     17
+   36  Crabe géant des Caraïbes …  B     (5,10)    8.1076     728.90     18     18
+   37  Corail-lab #Atoll           R      (4,7)    4.0802     775.17     19     18
+   38  Crabe géant des Caraïbes …  B      (7,5)    8.0332     720.86     19     19
+   39  Corail-lab #Atoll           R      (8,0)    8.3923     766.77     20     19
+   40  Crabe géant des Caraïbes …  B      (9,1)    8.0713     712.79     20     20
+   41  Corail-lab #Atoll           R      (4,5)    8.6884     758.08     21     20
+   42  Crabe géant des Caraïbes …  B      (6,7)    8.1240     704.67     21     21
+   43  Corail-lab #Atoll           R      (6,3)    4.0254     754.06     22     21
+   44  Crabe géant des Caraïbes …  B      (9,0)    8.1074     696.56     22     22
+   45  Corail-lab #Atoll           R      (6,2)    6.9621     747.10     23     22
+   46  Crabe géant des Caraïbes …  B      (8,1)    0.0003     696.56     23     23
+
+======================================================================

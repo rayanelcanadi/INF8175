@@ -1,0 +1,94 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 69
+  winner                      : Sardine des Océans #MagnusCarlsHex_it303_v2
+  player_R                    : Sardine des Océans #MagnusCarlsHex_it303_v2
+  player_B                    : Crabe géant des Caraïbes #RANKER_04
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 425.53
+  time_left_B                 : 62.19
+  time_used_R                 : 474.47
+  time_used_B                 : 837.81
+  avg_time_per_move_R         : 13.5562
+  avg_time_per_move_B         : 24.6416
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Sardine des Océans #Magnu…  R     (11,2)    2.2813     897.72      1      0
+    2  Crabe géant des Caraïbes …  B      (7,7)    0.0004     900.00      1      1
+    3  Sardine des Océans #Magnu…  R      (9,3)    4.0026     893.72      2      1
+    4  Crabe géant des Caraïbes …  B     (12,2)   65.1436     834.86      2      2
+    5  Sardine des Océans #Magnu…  R     (12,1)    2.1526     891.56      3      2
+    6  Crabe géant des Caraïbes …  B     (10,3)   65.2188     769.64      3      3
+    7  Sardine des Océans #Magnu…  R     (10,2)    2.2296     889.33      4      3
+    8  Crabe géant des Caraïbes …  B     (13,1)   14.8969     754.74      4      4
+    9  Sardine des Océans #Magnu…  R     (13,0)    2.1545     887.18      5      4
+   10  Crabe géant des Caraïbes …  B      (8,3)   65.0842     689.66      5      5
+   11  Sardine des Océans #Magnu…  R      (7,5)   30.8819     856.30      6      5
+   12  Crabe géant des Caraïbes …  B      (8,4)    9.3175     680.34      6      6
+   13  Sardine des Océans #Magnu…  R      (8,5)    2.3282     853.97      7      6
+   14  Crabe géant des Caraïbes …  B      (9,4)    7.6373     672.70      7      7
+   15  Sardine des Océans #Magnu…  R      (9,5)    2.1508     851.82      8      7
+   16  Crabe géant des Caraïbes …  B     (10,4)   41.8166     630.88      8      8
+   17  Sardine des Océans #Magnu…  R     (10,5)    2.2252     849.59      9      8
+   18  Crabe géant des Caraïbes …  B     (11,5)   65.0732     565.81      9      9
+   19  Sardine des Océans #Magnu…  R     (11,4)    2.1233     847.47     10      9
+   20  Crabe géant des Caraïbes …  B      (6,5)   55.2317     510.58     10     10
+   21  Sardine des Océans #Magnu…  R      (6,6)    2.1651     845.30     11     10
+   22  Crabe géant des Caraïbes …  B      (5,6)   19.3430     491.24     11     11
+   23  Sardine des Océans #Magnu…  R      (5,7)    2.1190     843.19     12     11
+   24  Crabe géant des Caraïbes …  B      (4,7)   26.3294     464.91     12     12
+   25  Sardine des Océans #Magnu…  R      (4,8)    2.1692     841.02     13     12
+   26  Crabe géant des Caraïbes …  B      (2,9)   65.4544     399.45     13     13
+   27  Sardine des Océans #Magnu…  R      (3,8)   30.0132     811.00     14     13
+   28  Crabe géant des Caraïbes …  B      (2,8)   32.4146     367.04     14     14
+   29  Sardine des Océans #Magnu…  R      (3,7)   30.0054     781.00     15     14
+   30  Crabe géant des Caraïbes …  B      (2,7)    7.5086     359.53     15     15
+   31  Sardine des Océans #Magnu…  R     (2,10)   60.0083     720.99     16     15
+   32  Crabe géant des Caraïbes …  B      (3,9)   11.9121     347.62     16     16
+   33  Sardine des Océans #Magnu…  R      (3,6)   60.0119     660.98     17     16
+   34  Crabe géant des Caraïbes …  B      (2,6)   11.2170     336.40     17     17
+   35  Sardine des Océans #Magnu…  R      (3,5)    2.0583     658.92     18     17
+   36  Crabe géant des Caraïbes …  B      (2,5)    9.0285     327.37     18     18
+   37  Sardine des Océans #Magnu…  R      (3,4)    2.3152     656.60     19     18
+   38  Crabe géant des Caraïbes …  B      (2,4)    9.5952     317.78     19     19
+   39  Sardine des Océans #Magnu…  R     (3,10)    2.0622     654.54     20     19
+   40  Crabe géant des Caraïbes …  B      (4,9)    0.6727     317.10     20     20
+   41  Sardine des Océans #Magnu…  R     (4,10)    2.1225     652.42     21     20
+   42  Crabe géant des Caraïbes …  B      (5,9)    6.7077     310.40     21     21
+   43  Sardine des Océans #Magnu…  R     (5,10)    2.0554     650.36     22     21
+   44  Crabe géant des Caraïbes …  B      (6,9)   51.8467     258.55     22     22
+   45  Sardine des Océans #Magnu…  R     (6,10)    2.1223     648.24     23     22
+   46  Crabe géant des Caraïbes …  B      (3,2)   43.1395     215.41     23     23
+   47  Sardine des Océans #Magnu…  R      (7,9)    2.0841     646.16     24     23
+   48  Crabe géant des Caraïbes …  B     (0,11)   35.9779     179.43     24     24
+   49  Sardine des Océans #Magnu…  R     (1,12)   30.0077     616.15     25     24
+   50  Crabe géant des Caraïbes …  B     (0,12)   30.0624     149.37     25     25
+   51  Sardine des Océans #Magnu…  R     (0,13)    2.0664     614.08     26     25
+   52  Crabe géant des Caraïbes …  B      (8,8)    1.1199     148.25     26     26
+   53  Sardine des Océans #Magnu…  R      (7,8)   30.0019     584.08     27     26
+   54  Crabe géant des Caraïbes …  B     (2,11)   24.7321     123.52     27     27
+   55  Sardine des Océans #Magnu…  R     (1,11)   60.0058     524.08     28     27
+   56  Crabe géant des Caraïbes …  B      (8,7)   20.6370     102.88     28     28
+   57  Sardine des Océans #Magnu…  R      (8,9)   30.0126     494.06     29     28
+   58  Crabe géant des Caraïbes …  B      (6,8)    1.9525     100.93     29     29
+   59  Sardine des Océans #Magnu…  R      (9,8)   30.0060     464.06     30     29
+   60  Crabe géant des Caraïbes …  B     (10,6)   14.1168      86.81     30     30
+   61  Sardine des Océans #Magnu…  R     (12,4)    2.0915     461.97     31     30
+   62  Crabe géant des Caraïbes …  B      (9,7)   13.0849      73.73     31     31
+   63  Sardine des Océans #Magnu…  R     (10,8)   30.0078     431.96     32     31
+   64  Crabe géant des Caraïbes …  B     (11,8)   11.0801      62.65     32     32
+   65  Sardine des Océans #Magnu…  R     (11,7)    2.0941     429.86     33     32
+   66  Crabe géant des Caraïbes …  B     (12,6)    0.4597      62.19     33     33
+   67  Sardine des Océans #Magnu…  R     (12,7)    2.2355     427.63     34     33
+   68  Crabe géant des Caraïbes …  B     (13,6)    0.0010      62.19     34     34
+   69  Sardine des Océans #Magnu…  R     (13,7)    2.0953     425.53     35     34
+
+======================================================================

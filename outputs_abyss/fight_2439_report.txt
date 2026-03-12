@@ -1,0 +1,65 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 40
+  winner                      : Crabe géant des Caraïbes #RANKER_02
+  player_R                    : Thon de l'Atlantide #HexkaruNakamura_V2
+  player_B                    : Crabe géant des Caraïbes #RANKER_02
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 689.68
+  time_left_B                 : 199.87
+  time_used_R                 : 210.32
+  time_used_B                 : 700.13
+  avg_time_per_move_R         : 10.5162
+  avg_time_per_move_B         : 35.0065
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Thon de l'Atlantide #Hexk…  R      (0,0)   11.5610     888.44      1      0
+    2  Crabe géant des Caraïbes …  B      (7,7)    0.0004     900.00      1      1
+    3  Thon de l'Atlantide #Hexk…  R      (1,0)   11.6182     876.82      2      1
+    4  Crabe géant des Caraïbes …  B      (5,4)   40.0416     859.96      2      2
+    5  Thon de l'Atlantide #Hexk…  R      (2,0)   10.8358     865.99      3      2
+    6  Crabe géant des Caraïbes …  B      (8,9)   40.0309     819.93      3      3
+    7  Thon de l'Atlantide #Hexk…  R      (3,0)   12.6282     853.36      4      3
+    8  Crabe géant des Caraïbes …  B      (5,2)   40.0184     779.91      4      4
+    9  Thon de l'Atlantide #Hexk…  R      (4,0)   10.6385     842.72      5      4
+   10  Crabe géant des Caraïbes …  B      (7,5)   40.0019     739.91      5      5
+   11  Thon de l'Atlantide #Hexk…  R      (6,0)   13.6262     829.09      6      5
+   12  Crabe géant des Caraïbes …  B      (8,1)   40.1025     699.80      6      6
+   13  Thon de l'Atlantide #Hexk…  R      (5,0)   10.3569     818.74      7      6
+   14  Crabe géant des Caraïbes …  B      (7,0)   40.1892     659.62      7      7
+   15  Thon de l'Atlantide #Hexk…  R      (6,1)   10.7144     808.02      8      7
+   16  Crabe géant des Caraïbes …  B      (8,3)   40.1675     619.45      8      8
+   17  Thon de l'Atlantide #Hexk…  R      (7,1)   10.6761     797.34      9      8
+   18  Crabe géant des Caraïbes …  B      (8,2)   40.0397     579.41      9      9
+   19  Thon de l'Atlantide #Hexk…  R      (7,6)   10.5974     786.75     10      9
+   20  Crabe géant des Caraïbes …  B      (8,6)   40.0426     539.37     10     10
+   21  Thon de l'Atlantide #Hexk…  R      (8,5)   12.7152     774.03     11     10
+   22  Crabe géant des Caraïbes …  B      (6,6)   40.2013     499.16     11     11
+   23  Thon de l'Atlantide #Hexk…  R      (8,0)   10.0300     764.00     12     11
+   24  Crabe géant des Caraïbes …  B      (9,0)   40.1176     459.05     12     12
+   25  Thon de l'Atlantide #Hexk…  R      (7,2)   10.5031     753.50     13     12
+   26  Crabe géant des Caraïbes …  B      (6,7)   40.0784     418.97     13     13
+   27  Thon de l'Atlantide #Hexk…  R      (7,3)   11.6985     741.80     14     13
+   28  Crabe géant des Caraïbes …  B      (7,4)   40.1563     378.81     14     14
+   29  Thon de l'Atlantide #Hexk…  R      (5,5)   10.1809     731.62     15     14
+   30  Crabe géant des Caraïbes …  B      (5,9)   40.0143     338.80     15     15
+   31  Thon de l'Atlantide #Hexk…  R      (5,6)   10.3115     721.31     16     15
+   32  Crabe géant des Caraïbes …  B     (4,11)   40.0470     298.75     16     16
+   33  Thon de l'Atlantide #Hexk…  R      (5,7)   10.0170     711.29     17     16
+   34  Crabe géant des Caraïbes …  B     (3,13)   37.4365     261.31     17     17
+   35  Thon de l'Atlantide #Hexk…  R      (5,8)   10.2857     701.01     18     17
+   36  Crabe géant des Caraïbes …  B      (6,8)   32.7169     228.60     18     18
+   37  Thon de l'Atlantide #Hexk…  R      (4,9)    8.3619     692.64     19     18
+   38  Crabe géant des Caraïbes …  B     (4,10)   28.7260     199.87     19     19
+   39  Thon de l'Atlantide #Hexk…  R     (0,13)    2.9684     689.68     20     19
+   40  Crabe géant des Caraïbes …  B     (3,12)    0.0002     199.87     20     20
+
+======================================================================

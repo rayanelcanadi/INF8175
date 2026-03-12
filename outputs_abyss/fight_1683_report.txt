@@ -1,0 +1,92 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 67
+  winner                      : Serpent des Marais #BlazingFastv10
+  player_R                    : Serpent des Marais #BlazingFastv10
+  player_B                    : Thon de l'Atlantide #HexkaruNakamura_V2
+  score_R                     : 1
+  score_B                     : 0
+  time_left_R                 : 637.9
+  time_left_B                 : 559.75
+  time_used_R                 : 262.1
+  time_used_B                 : 340.25
+  avg_time_per_move_R         : 7.7088
+  avg_time_per_move_B         : 10.3108
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R      (7,7)    0.0003     900.00      1      0
+    2  Thon de l'Atlantide #Hexk…  B      (4,7)   11.0888     888.91      1      1
+    3  Serpent des Marais #Blazi…  R      (3,8)   10.0262     889.97      2      1
+    4  Thon de l'Atlantide #Hexk…  B      (4,8)    9.3603     879.55      2      2
+    5  Serpent des Marais #Blazi…  R      (3,9)   10.1258     879.85      3      2
+    6  Thon de l'Atlantide #Hexk…  B      (4,9)    9.5289     870.02      3      3
+    7  Serpent des Marais #Blazi…  R     (4,10)   10.0577     869.79      4      3
+    8  Thon de l'Atlantide #Hexk…  B     (3,10)   11.5039     858.52      4      4
+    9  Serpent des Marais #Blazi…  R     (3,11)    0.8976     868.89      5      4
+   10  Thon de l'Atlantide #Hexk…  B     (2,11)   10.1242     848.39      5      5
+   11  Serpent des Marais #Blazi…  R     (2,12)   10.0309     858.86      6      5
+   12  Thon de l'Atlantide #Hexk…  B     (1,12)   10.2161     838.18      6      6
+   13  Serpent des Marais #Blazi…  R     (1,13)    8.6075     850.25      7      6
+   14  Thon de l'Atlantide #Hexk…  B     (0,13)   10.0990     828.08      7      7
+   15  Serpent des Marais #Blazi…  R      (8,2)   14.0665     836.19      8      7
+   16  Thon de l'Atlantide #Hexk…  B      (4,6)   12.5953     815.48      8      8
+   17  Serpent des Marais #Blazi…  R      (5,5)   14.0328     822.15      9      8
+   18  Thon de l'Atlantide #Hexk…  B      (4,5)   10.6139     804.87      9      9
+   19  Serpent des Marais #Blazi…  R     (13,7)    7.5211     814.63     10      9
+   20  Thon de l'Atlantide #Hexk…  B      (4,2)   10.6431     794.23     10     10
+   21  Serpent des Marais #Blazi…  R     (10,4)    4.5318     810.10     11     10
+   22  Thon de l'Atlantide #Hexk…  B      (4,0)   11.0626     783.16     11     11
+   23  Serpent des Marais #Blazi…  R     (2,10)    3.6071     806.49     12     11
+   24  Thon de l'Atlantide #Hexk…  B      (4,1)   10.2210     772.94     12     12
+   25  Serpent des Marais #Blazi…  R      (4,4)   14.0094     792.49     13     12
+   26  Thon de l'Atlantide #Hexk…  B      (3,3)   10.7835     762.16     13     13
+   27  Serpent des Marais #Blazi…  R      (3,5)   14.0836     778.40     14     13
+   28  Thon de l'Atlantide #Hexk…  B      (4,3)   10.8782     751.28     14     14
+   29  Serpent des Marais #Blazi…  R      (5,4)    5.2875     773.11     15     14
+   30  Thon de l'Atlantide #Hexk…  B      (2,4)   10.8627     740.42     15     15
+   31  Serpent des Marais #Blazi…  R      (2,5)    8.0556     765.06     16     15
+   32  Thon de l'Atlantide #Hexk…  B      (1,5)   10.2168     730.20     16     16
+   33  Serpent des Marais #Blazi…  R      (1,6)    8.0500     757.01     17     16
+   34  Thon de l'Atlantide #Hexk…  B      (0,6)   10.4928     719.71     17     17
+   35  Serpent des Marais #Blazi…  R      (0,7)    0.2697     756.74     18     17
+   36  Thon de l'Atlantide #Hexk…  B      (5,3)   10.6946     709.01     18     18
+   37  Serpent des Marais #Blazi…  R      (6,5)    8.0833     748.66     19     18
+   38  Thon de l'Atlantide #Hexk…  B      (5,6)   10.4639     698.55     19     19
+   39  Serpent des Marais #Blazi…  R      (7,5)    6.0934     742.56     20     19
+   40  Thon de l'Atlantide #Hexk…  B      (6,3)   10.6602     687.89     20     20
+   41  Serpent des Marais #Blazi…  R      (8,5)    8.0206     734.54     21     20
+   42  Thon de l'Atlantide #Hexk…  B      (6,6)   13.9704     673.92     21     21
+   43  Serpent des Marais #Blazi…  R      (9,5)    8.0794     726.46     22     21
+   44  Thon de l'Atlantide #Hexk…  B      (9,6)   13.0849     660.84     22     22
+   45  Serpent des Marais #Blazi…  R      (7,6)    8.0852     718.38     23     22
+   46  Thon de l'Atlantide #Hexk…  B      (5,8)   10.5285     650.31     23     23
+   47  Serpent des Marais #Blazi…  R      (8,6)    8.0271     710.35     24     23
+   48  Thon de l'Atlantide #Hexk…  B      (6,8)   10.1010     640.21     24     24
+   49  Serpent des Marais #Blazi…  R      (3,4)    8.0322     702.32     25     24
+   50  Thon de l'Atlantide #Hexk…  B      (7,8)   10.2765     629.93     25     25
+   51  Serpent des Marais #Blazi…  R      (8,7)    8.0371     694.28     26     25
+   52  Thon de l'Atlantide #Hexk…  B      (8,8)   10.1344     619.79     26     26
+   53  Serpent des Marais #Blazi…  R      (9,7)    8.0140     686.27     27     26
+   54  Thon de l'Atlantide #Hexk…  B      (9,8)   11.0126     608.78     27     27
+   55  Serpent des Marais #Blazi…  R      (6,7)    8.0948     678.17     28     27
+   56  Thon de l'Atlantide #Hexk…  B     (10,7)   12.2269     596.56     28     28
+   57  Serpent des Marais #Blazi…  R      (6,4)    8.0659     670.11     29     28
+   58  Thon de l'Atlantide #Hexk…  B     (10,5)   10.9679     585.59     29     29
+   59  Serpent des Marais #Blazi…  R     (11,4)    8.0453     662.06     30     29
+   60  Thon de l'Atlantide #Hexk…  B     (10,6)    7.4280     578.16     30     30
+   61  Serpent des Marais #Blazi…  R     (11,5)    8.0385     654.02     31     30
+   62  Thon de l'Atlantide #Hexk…  B     (11,6)    8.7621     569.40     31     31
+   63  Serpent des Marais #Blazi…  R      (7,4)    8.0731     645.95     32     31
+   64  Thon de l'Atlantide #Hexk…  B     (12,2)    7.0334     562.36     32     32
+   65  Serpent des Marais #Blazi…  R     (12,4)    8.0482     637.90     33     32
+   66  Thon de l'Atlantide #Hexk…  B     (12,0)    2.6188     559.75     33     33
+   67  Serpent des Marais #Blazi…  R     (13,3)    0.0003     637.90     34     33
+
+======================================================================

@@ -1,0 +1,97 @@
+======================================================================
+                    HEX GAME REPORT  [ABYSS]
+======================================================================
+
+── MATCH SUMMARY ────────────────────────────────────────────────────
+  board_size                  : 14x14
+  status                      : done
+  total_moves                 : 72
+  winner                      : Dauphin de l'Atlantide #decentBot_V2_C029
+  player_R                    : Serpent des Marais #BlazingFastv10
+  player_B                    : Dauphin de l'Atlantide #decentBot_V2_C029
+  score_R                     : 0
+  score_B                     : 1
+  time_left_R                 : 677.7
+  time_left_B                 : 589.97
+  time_used_R                 : 222.3
+  time_used_B                 : 310.03
+  avg_time_per_move_R         : 6.1749
+  avg_time_per_move_B         : 8.6118
+
+── MOVE LOG ─────────────────────────────────────────────────────────
+ Move  Player                      P      Coord   Time(s)   Rem.Time  R tot  B tot
+----------------------------------------------------------------------------------
+    1  Serpent des Marais #Blazi…  R      (7,7)    0.0003     900.00      1      0
+    2  Dauphin de l'Atlantide #d…  B      (5,8)   28.2118     871.79      1      1
+    3  Serpent des Marais #Blazi…  R      (5,9)   10.1147     889.88      2      1
+    4  Dauphin de l'Atlantide #d…  B     (3,10)   28.1649     843.62      2      2
+    5  Serpent des Marais #Blazi…  R      (4,9)    1.0687     888.82      3      2
+    6  Dauphin de l'Atlantide #d…  B      (3,9)   28.1833     815.44      3      3
+    7  Serpent des Marais #Blazi…  R      (4,8)   10.0621     878.75      4      3
+    8  Dauphin de l'Atlantide #d…  B      (3,8)   28.1739     787.27      4      4
+    9  Serpent des Marais #Blazi…  R      (4,7)   10.0686     868.69      5      4
+   10  Dauphin de l'Atlantide #d…  B      (3,7)   28.1343     759.13      5      5
+   11  Serpent des Marais #Blazi…  R      (4,6)    0.6912     867.99      6      5
+   12  Dauphin de l'Atlantide #d…  B      (3,6)   28.1692     730.96      6      6
+   13  Serpent des Marais #Blazi…  R      (3,5)   10.0724     857.92      7      6
+   14  Dauphin de l'Atlantide #d…  B      (4,5)   28.1612     702.80      7      7
+   15  Serpent des Marais #Blazi…  R     (2,11)   14.0130     843.91      8      7
+   16  Dauphin de l'Atlantide #d…  B     (3,11)   28.2139     674.59      8      8
+   17  Serpent des Marais #Blazi…  R      (1,8)    5.0406     838.87      9      8
+   18  Dauphin de l'Atlantide #d…  B      (4,4)   28.1332     646.45      9      9
+   19  Serpent des Marais #Blazi…  R      (2,6)    4.6929     834.18     10      9
+   20  Dauphin de l'Atlantide #d…  B      (4,3)   28.1818     618.27     10     10
+   21  Serpent des Marais #Blazi…  R     (10,3)    4.6900     829.49     11     10
+   22  Dauphin de l'Atlantide #d…  B      (5,1)   28.1521     590.12     11     11
+   23  Serpent des Marais #Blazi…  R     (2,12)   14.0477     815.44     12     11
+   24  Dauphin de l'Atlantide #d…  B     (3,12)    0.0430     590.08     12     12
+   25  Serpent des Marais #Blazi…  R      (2,7)   14.0398     801.40     13     12
+   26  Dauphin de l'Atlantide #d…  B     (8,10)    0.0094     590.07     13     13
+   27  Serpent des Marais #Blazi…  R      (1,7)   14.0280     787.37     14     13
+   28  Dauphin de l'Atlantide #d…  B     (8,11)    0.0094     590.06     14     14
+   29  Serpent des Marais #Blazi…  R      (2,8)    8.0412     779.33     15     14
+   30  Dauphin de l'Atlantide #d…  B      (8,9)    0.0053     590.05     15     15
+   31  Serpent des Marais #Blazi…  R      (5,7)    8.0711     771.26     16     15
+   32  Dauphin de l'Atlantide #d…  B     (5,12)    0.0052     590.05     16     16
+   33  Serpent des Marais #Blazi…  R      (5,6)    8.0159     763.24     17     16
+   34  Dauphin de l'Atlantide #d…  B      (6,2)    0.0052     590.04     17     17
+   35  Serpent des Marais #Blazi…  R      (6,6)    8.0144     755.23     18     17
+   36  Dauphin de l'Atlantide #d…  B      (8,5)    0.0082     590.03     18     18
+   37  Serpent des Marais #Blazi…  R     (3,13)    8.0608     747.17     19     18
+   38  Dauphin de l'Atlantide #d…  B     (4,11)    0.0124     590.02     19     19
+   39  Serpent des Marais #Blazi…  R      (7,6)    2.9398     744.23     20     19
+   40  Dauphin de l'Atlantide #d…  B      (8,8)    0.0041     590.02     20     20
+   41  Serpent des Marais #Blazi…  R     (10,2)    3.3619     740.87     21     20
+   42  Dauphin de l'Atlantide #d…  B     (8,12)    0.0037     590.01     21     21
+   43  Serpent des Marais #Blazi…  R      (7,1)    2.9541     737.91     22     21
+   44  Dauphin de l'Atlantide #d…  B      (7,2)    0.0038     590.01     22     22
+   45  Serpent des Marais #Blazi…  R      (1,3)    2.8891     735.02     23     22
+   46  Dauphin de l'Atlantide #d…  B      (6,4)    0.0034     590.01     23     23
+   47  Serpent des Marais #Blazi…  R      (7,4)    3.0466     731.98     24     23
+   48  Dauphin de l'Atlantide #d…  B      (9,1)    0.0073     590.00     24     24
+   49  Serpent des Marais #Blazi…  R     (11,5)    3.4312     728.54     25     24
+   50  Dauphin de l'Atlantide #d…  B      (6,9)    0.0027     590.00     25     25
+   51  Serpent des Marais #Blazi…  R      (3,4)    2.3904     726.15     26     25
+   52  Dauphin de l'Atlantide #d…  B     (5,10)    0.0027     589.99     26     26
+   53  Serpent des Marais #Blazi…  R     (11,3)    8.1224     718.03     27     26
+   54  Dauphin de l'Atlantide #d…  B      (3,1)    0.0027     589.99     27     27
+   55  Serpent des Marais #Blazi…  R      (6,7)    8.0090     710.02     28     27
+   56  Dauphin de l'Atlantide #d…  B      (5,2)    0.0026     589.99     28     28
+   57  Serpent des Marais #Blazi…  R      (5,0)    8.0811     701.94     29     28
+   58  Dauphin de l'Atlantide #d…  B      (3,2)    0.0027     589.99     29     29
+   59  Serpent des Marais #Blazi…  R      (6,0)    8.0828     693.86     30     29
+   60  Dauphin de l'Atlantide #d…  B      (4,0)    0.0025     589.98     30     30
+   61  Serpent des Marais #Blazi…  R      (4,2)    8.0666     685.79     31     30
+   62  Dauphin de l'Atlantide #d…  B      (3,3)    0.0026     589.98     31     31
+   63  Serpent des Marais #Blazi…  R     (2,13)    0.0006     685.79     32     31
+   64  Dauphin de l'Atlantide #d…  B     (6,12)    0.0014     589.98     32     32
+   65  Serpent des Marais #Blazi…  R      (7,8)    8.0860     677.71     33     32
+   66  Dauphin de l'Atlantide #d…  B      (7,9)    0.0015     589.98     33     33
+   67  Serpent des Marais #Blazi…  R     (7,13)    0.0008     677.70     34     33
+   68  Dauphin de l'Atlantide #d…  B     (6,13)    0.0014     589.98     34     34
+   69  Serpent des Marais #Blazi…  R     (4,12)    0.0011     677.70     35     34
+   70  Dauphin de l'Atlantide #d…  B     (6,10)    0.0015     589.98     35     35
+   71  Serpent des Marais #Blazi…  R     (5,11)    0.0011     677.70     36     35
+   72  Dauphin de l'Atlantide #d…  B     (6,11)    0.0014     589.97     36     36
+
+======================================================================
